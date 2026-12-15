@@ -1,0 +1,1514 @@
+<!doctype html><html lang="mn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1e456f"><title>Med Pass — Техник ашиглалтын цахим дэвтэр</title><style>
+:root{--nav:#1e456f;--nav2:#163655;--blue:#285d91;--ink:#26384b;--muted:#64768b;--bg:#e9edf2;--line:#e0e6ed;--green:#16734d;--orange:#986019}*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #75a9dd;outline-offset:2px}button{border:0;border-radius:7px;padding:10px 15px;background:#edf1f5;color:var(--nav);font-weight:600}button:hover{filter:brightness(.95)}button.primary{background:var(--nav);color:white}button.danger{color:#a32929}button.small{padding:6px 10px;font-size:13px}.shell{display:grid;grid-template-columns:238px minmax(0,1fr);min-height:100vh}.sidebar{background:var(--nav);color:white;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}.brand{padding:26px 22px 24px;display:flex;gap:12px;align-items:center}.brandmark{width:42px;height:42px;border:2px solid #a9c9e8;border-radius:10px;display:grid;place-items:center;font-size:28px;font-weight:300}.brand strong{font-size:24px;letter-spacing:.3px;line-height:1.1}.brand small{display:block;color:#b5cde5;font-size:10px;letter-spacing:1.4px;margin-top:5px}.navtitle{padding:12px 22px 6px;color:#a9c1db;font-size:11px;letter-spacing:1px}.nav button{width:100%;display:flex;align-items:center;gap:12px;text-align:left;border-radius:0;background:transparent;color:#c4d7e9;padding:13px 22px;font-weight:500}.nav button.active{background:#4774a0;color:white;box-shadow:inset 3px 0 #a6d0fa}.nav .ico{width:22px;text-align:center;font-size:19px}.sidebottom{margin-top:auto;padding:20px 22px;color:#c4d7e9;font-size:12px;border-top:1px solid #ffffff20}.main{min-width:0}.top{height:auto;min-height:75px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 28px;position:sticky;top:0;z-index:5}.topright{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2a9a6a;margin-right:7px}.dot.off{background:#d18a33}.muted{color:var(--muted)}.tiny{font-size:12px}.content{padding:28px;max-width:1500px;margin:auto}.heading{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:0 0 22px;flex-wrap:wrap}h1{font-size:25px;color:var(--nav);margin:0;font-weight:650}h2{font-size:18px;margin:0 0 12px}h3{font-size:16px;margin:0 0 6px}p{margin:5px 0 12px}.heading p{margin:4px 0 0}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:22px}.stat,.panel,.device{background:white;border:1px solid #e0e5eb;border-radius:10px;box-shadow:0 2px 5px #253a5010}.stat{padding:17px}.stat .number{font-size:30px;font-weight:700;line-height:1.25;margin:8px 0 2px;color:var(--nav)}.stat .symbol{float:right;background:#edf3f9;color:var(--blue);border-radius:8px;padding:5px 9px}.panel{padding:20px;margin-bottom:20px}.panelhead{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.panelhead h2{margin:0}.devicegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.device{overflow:hidden}.devicebody{padding:19px 20px}.devicefoot{padding:12px 18px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}.devhead{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}.devicon{background:#edf3f9;color:var(--blue);border-radius:9px;min-width:42px;height:42px;display:grid;place-items:center;font-size:22px}.devname{flex:1;min-width:0}.devname h3{overflow-wrap:anywhere}.badge{display:inline-block;border-radius:20px;padding:4px 9px;font-size:12px;white-space:normal;background:#e8eef5;color:var(--nav);font-weight:650}.badge.good{background:#e7f5ed;color:var(--green)}.badge.warn{background:#fff1dd;color:var(--orange)}.badge.bad{background:#fbe8e8;color:#a12e2e}.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.meta small,.fieldlabel{display:block;color:var(--muted);font-size:12px}.meta b{display:block;overflow-wrap:anywhere;font-size:13px;margin-top:3px}.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.filters input{flex:1;min-width:170px}.filters select{min-width:140px}input,select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:7px;padding:10px 11px;background:white;color:var(--ink)}.filters select{width:auto}.notice{border:1px solid #cbdbea;background:#f2f7fd;border-radius:8px;padding:13px 15px;margin-bottom:20px;color:#315677}.notice.warn{background:#fff8ec;border-color:#f0d9b4;color:#87581d}.columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}th{font-size:12px;color:var(--muted);font-weight:650;background:#f7f9fb}td{max-width:340px}tr:last-child td{border-bottom:0}.empty{text-align:center;padding:25px;color:var(--muted)}.barrow{display:grid;grid-template-columns:140px 1fr 32px;align-items:center;gap:10px;margin:14px 0}.bartrack{background:#e9eef4;height:12px;border-radius:7px;overflow:hidden}.barfill{height:100%;background:#4d7ca8;border-radius:7px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.formgrid label{font-weight:600;font-size:13px}.formgrid label input,.formgrid label select,.formgrid label textarea{margin-top:5px;font-weight:400}.full{grid-column:1/-1}dialog{border:0;border-radius:13px;padding:0;width:min(740px,calc(100% - 24px));max-height:90vh;color:var(--ink);box-shadow:0 20px 80px #142c4c55}dialog::backdrop{background:#142b4866}.modalhead{padding:18px 23px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}.modalhead h2{margin:0}.modalbody{padding:20px 23px}.modalfoot{display:flex;justify-content:flex-end;gap:8px;padding:15px 23px;border-top:1px solid var(--line)}.toast{position:fixed;bottom:20px;right:22px;background:#183b5e;color:white;padding:13px 20px;border-radius:9px;z-index:99;box-shadow:0 4px 20px #0003;max-width:90vw}.hidden{display:none!important}.back{margin-bottom:12px}.detailgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.detailgrid div{border-bottom:1px solid var(--line);padding-bottom:9px;overflow-wrap:anywhere}.detailgrid b{display:block;margin-top:4px}.steps{padding-left:20px}.steps li{margin-bottom:8px}.actions{display:flex;flex-wrap:wrap;gap:9px}.preline{white-space:pre-wrap}.menuToggle{display:none}@media(max-width:950px){.stats{grid-template-columns:repeat(2,1fr)}.devicegrid,.columns{grid-template-columns:1fr}.shell{grid-template-columns:200px minmax(0,1fr)}.content{padding:20px}.top{padding:12px 20px}}@media(max-width:650px){.shell{display:block}.sidebar{position:fixed;z-index:15;width:238px;height:100dvh;left:0;top:0;transform:translateX(-100%);transition:transform .2s}.sidebar.open{transform:translateX(0)}.menuToggle{display:inline-block}.top{position:sticky;padding:10px 12px}.topright{gap:6px}.content{padding:16px}.stats{gap:9px}.stat{padding:12px}.formgrid,.detailgrid{grid-template-columns:1fr}.meta{grid-template-columns:repeat(2,1fr)}.heading{margin-bottom:16px}.barrow{grid-template-columns:110px 1fr 25px}.brand{padding:20px}}@media print{.sidebar,.top,.heading button,.actions,.back,.devicefoot,.filters,.notice{display:none!important}.shell{display:block}.content{padding:0}.panel{box-shadow:none;break-inside:avoid}body{background:white}}
+.loginScreen{min-height:100dvh;display:grid;place-items:center;padding:24px;background:linear-gradient(125deg,#1e456f 0%,#1e456f 32%,#e9edf2 32%,#e9edf2 100%)}.loginCard{background:white;width:min(440px,100%);border-radius:14px;padding:30px;box-shadow:0 12px 45px #142b4830}.loginBrand{display:flex;align-items:center;gap:12px;margin-bottom:28px}.loginBrand .brandmark{background:#1e456f;color:white;flex-shrink:0}.loginCard form label{display:block;font-size:13px;font-weight:650;margin:15px 0}.loginCard input{margin-top:5px}.loginCard form button{width:100%}.loginCard code{font-size:13px}.loginCard button:disabled{opacity:.5}.nav{overflow:auto}.sidebar .nav{min-height:0}.nav button{padding:10px 18px;font-size:14px}.event3{border-left:3px solid #4774a0;padding:10px 15px;margin:12px 0;background:#f7f9fb}.checkline3{display:grid;grid-template-columns:1fr 150px;gap:12px;align-items:center;margin:8px 0}.badge.bad{font-weight:750}@media(max-width:450px){.checkline3{grid-template-columns:1fr}.brand strong{font-size:20px}}
+:root{color-scheme:light;--nav:#142d4e;--nav2:#0d233d;--blue:#2563eb;--ink:#18283d;--muted:#607188;--bg:#f4f7fb;--surface:#fff;--subtle:#f0f4f9;--line:#dfe7f0;--green:#047857;--orange:#a16207;--accent:#2563eb;--goodbg:#dcfce7;--warnbg:#fff4db;--badbg:#fee2e2;--bad:#b91c1c}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6edf7;--muted:#a4b3c9;--bg:#101827;--surface:#1b2739;--subtle:#243247;--line:#33435b;--green:#86efac;--orange:#fcd34d;--accent:#8bb6ff;--goodbg:#173e34;--warnbg:#49381e;--badbg:#4b2933;--bad:#fca5a5}
+body{font-family:Inter,'Segoe UI',system-ui,sans-serif;font-size:14px;line-height:1.6}button{border-radius:10px;background:var(--subtle);color:var(--ink);transition:background .15s,transform .15s}button.primary{background:#2563eb;color:white}button:hover{transform:translateY(-1px)}button:disabled{opacity:.55;cursor:not-allowed;transform:none}h1{font-size:29px;letter-spacing:-.7px;color:var(--ink);font-weight:750}h2{font-size:17px;letter-spacing:-.25px}.heading{margin-bottom:20px}.shell{grid-template-columns:244px minmax(0,1fr)}.sidebar{background:linear-gradient(165deg,#142d4e,#0d233d);box-shadow:3px 0 24px #10274615}.brand{padding:26px 19px}.brandmark{background:#2563eb;border:0;border-radius:12px;color:#fff;box-shadow:0 5px 14px #0002}.brand strong{font-size:23px;letter-spacing:-.5px}.brand small{font-size:9px;letter-spacing:1px}.navtitle{color:#a4b8d2}.nav{padding:0 10px 12px;scrollbar-width:thin}.nav button{border-radius:9px;padding:10px 11px;margin:3px 0;gap:11px;color:#cbd9ec}.nav button.active{background:#2563eb;box-shadow:none;color:white}.nav .ico{display:grid;place-items:center}.sidebottom{padding:14px 20px}.top,.panel,.device,.stat,.loginCard,dialog{background:var(--surface);color:var(--ink);border-color:var(--line)}.top{min-height:68px;box-shadow:0 3px 12px #0f172a05}.content{padding:26px 32px;max-width:1620px}.panel,.stat,.device{border:1px solid var(--line);border-radius:15px;box-shadow:0 3px 15px #142d4e08}.stat{padding:19px}.stat .number{color:var(--ink);font-size:32px;letter-spacing:-1px}.stat .symbol,.devicon{background:var(--subtle);color:var(--accent)}input,select,textarea{background:var(--surface);color:var(--ink);border-color:var(--line);border-radius:9px}th{background:var(--subtle)}.notice{background:var(--subtle);color:var(--ink);border-color:var(--line)}.notice.warn{background:var(--warnbg);color:var(--orange);border-color:var(--line)}.badge{background:var(--subtle);color:var(--ink)}.badge.good{background:var(--goodbg);color:var(--green)}.badge.warn{background:var(--warnbg);color:var(--orange)}.badge.bad{background:var(--badbg);color:var(--bad)}.event3,.bartrack{background:var(--subtle)}.barfill{background:#2563eb}.loginScreen{background:radial-gradient(ellipse at 15% 20%,#2563eb 0%,#142d4e 37%,#0d233d 74%)}.loginCard{width:min(470px,100%);border-radius:22px;padding:32px}.loginBrand .brandmark{background:#2563eb}.loginCard .notice{font-size:12px}.iconMP{width:19px;height:19px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.top .iconMP{width:17px;height:17px}.mpHero{background:linear-gradient(110deg,#142d4e,#214e87);color:#fff;padding:25px 28px;border-radius:17px;margin:0 0 20px;display:flex;justify-content:space-between;align-items:center;gap:18px}.mpHero h1{color:#fff;margin:5px 0}.mpHero .muted{color:#c5d9f4}.mpHero button{background:#ffffff1c;color:#fff;border:1px solid #ffffff4c}.mpHero .actions{align-items:center}.mpGrid{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}.mpKpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.mpKpi .stat{margin:0}.mpTimeline{border-left:2px solid var(--line);padding-left:22px;margin-left:9px}.mpEvent{position:relative;padding:0 0 18px}.mpEvent:before{content:'';position:absolute;left:-29px;top:5px;width:12px;height:12px;border-radius:50%;background:#2563eb;border:2px solid var(--surface)}.mpBoard{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(215px,1fr);gap:12px;overflow:auto;padding:0 0 12px;scroll-snap-type:x proximity}.mpLane{background:var(--subtle);border-radius:13px;padding:12px;min-height:210px;scroll-snap-align:start;border:1px solid var(--line)}.mpLane h3{font-size:13px}.mpTicket{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;box-shadow:0 2px 8px #10274608}.mpTicket .actions{margin-top:10px}.mpRow{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:13px 0}.mpRow:last-child{border-bottom:0}.mpRow.unread{border-left:3px solid #2563eb;padding-left:10px}.mpRow .actions{flex-shrink:0}.mpDue{font-weight:650}.mpTag{font-size:12px;font-weight:650;color:var(--muted);letter-spacing:.45px;text-transform:uppercase}.mpCount{display:inline-block;margin-left:4px;background:#b91c1c;color:white;border-radius:20px;padding:1px 7px;font-size:11px}.mpDonut{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;flex-shrink:0}.mpDonut div{width:91px;height:91px;border-radius:50%;background:var(--surface);display:grid;place-content:center;text-align:center}.mpDonut strong{font-size:24px}.mpHint{font-size:12px;color:var(--muted);margin:6px 0}.mpFlash{animation:mpEnter .24s ease both}@keyframes mpEnter{from{opacity:.7;transform:translateY(5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}@media(max-width:950px){.shell{grid-template-columns:210px minmax(0,1fr)}.content{padding:20px}.mpGrid{grid-template-columns:1fr}.mpHero{padding:20px}}@media(max-width:650px){.shell{display:block}.content{padding:14px}.mpHero{align-items:start;flex-direction:column}.mpRow{align-items:start;flex-wrap:wrap}.mpHero h1{font-size:23px}.topright{gap:5px}.top{padding:9px 10px}.mpKpi{grid-template-columns:1fr 1fr}.loginCard{padding:23px}.topright #demoToggle{font-size:11px}.sidebar{width:244px}}@media print{:root,html[data-theme=dark]{color-scheme:light;--ink:#111827;--muted:#475569;--surface:white;--subtle:#f1f5f9;--line:#cbd5e1;--bg:white}body{background:white;color:#111827;font-size:11pt}.mpHero,button,.mpNoPrint,.toast,.modalhead,.modalfoot{display:none!important}.panel{border:1px solid #cbd5e1;box-shadow:none}.mpTimeline{break-inside:auto}.mpEvent{break-inside:avoid}.tablewrap{overflow:visible}td,th{max-width:none}.content{max-width:none}}
+
+</style></head><body><section id="loginScreen" class="loginScreen"><div class="loginCard"><div class="loginBrand"><div class="brandmark">+</div><div><h1>Med Pass</h1><span class="tiny muted">ТЕХНИК АШИГЛАЛТЫН ЦАХИМ ПАСПОРТ</span></div></div><h2>Системд нэвтрэх</h2><p class="muted">Хувийн бүртгэлээр нэвтэрч, үйлдлээ баталгаажуулна.</p><form id="loginForm"><label>Ажиллах горим<select id="modeChoice"><option value="demo">Дотоод туршилт</option><option value="cloud">Үүлэн горим · Supabase</option></select></label><div id="cloudConfig" class="hidden"><label>Supabase Project URL<input id="cloudUrl" placeholder="https://project.supabase.co"></label><label>Publishable key<input id="cloudKey" placeholder="sb_publishable_…" autocomplete="off"></label><label style="display:flex;gap:8px;align-items:center"><input style="width:auto" id="trustedDevice" type="checkbox"> Энэ нь миний итгэмжлэгдсэн төхөөрөмж. Offline өгөгдөл дотоодод хадгалахыг зөвшөөрнө.</label><p class="tiny muted">Зөвхөн туршилтын өгөгдөл. Secret key оруулахгүй.</p></div><label><span id="loginLabel">Нэвтрэх нэр</span><input id="loginName" name="username" required autocomplete="username" placeholder="engineer"></label><label>Нууц үг<input name="password" type="password" required autocomplete="current-password" placeholder="Нууц үгээ оруулна уу"></label><p id="loginError" role="alert" style="color:#a32929"></p><button id="loginSubmit" disabled class="primary" type="submit">Нэвтрэх →</button></form><div id="demoInfo" class="notice" style="margin-top:22px;margin-bottom:0"><b>Туршилтын эрхүүд</b><br>Инженер: <code>engineer</code><br>Сувилагч: <code>nurse</code><br>Эмч: <code>doctor</code><br>Удирдлага: <code>manager</code><br>Техникч: <code>tech</code><br>Бүгдийн нууц үг: <code>Demo1234</code><br><small>Интернэтгүй үед ч энэ хөтөчид нэвтэрч болно. Зөвхөн жишээ өгөгдөл ашиглана.</small></div></div></section><div class="shell hidden"><aside class="sidebar" id="sidebar"><div class="brand"><div class="brandmark">+</div><div><strong>Med Pass</strong><small>ТЕХНИК АШИГЛАЛТЫН ПАСПОРТ</small></div></div><div class="navtitle">УДИРДЛАГА</div><nav class="nav" id="nav"></nav><div class="sidebottom">4-р баг · Med Pass<br>Техник ашиглалтын цахим дэвтэр<br><span id="sideStorage">Төхөөрөмжид хадгална</span></div></aside><main class="main"><header class="top"><div><button class="menuToggle small" id="menu" aria-label="Цэс">☰</button> <span id="net"><span class="dot"></span>Сүлжээ шалгаж байна</span><div class="tiny muted" id="storageState"></div></div><div class="topright"><button class="small" id="demoToggle">Offline турших</button><span class="tiny muted">Ажилтан:</span><button class="small" id="userBtn"></button><button class="small" id="logoutBtn">Гарах</button></div></header><div class="content" id="content"></div></main></div><dialog id="modal"></dialog><div class="toast hidden" id="toast" role="status"></div><input type="file" id="importFile" accept=".json,application/json" hidden>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), KEY='medpass.v3.data', USERKEY='medpass.v3.accounts';
+const statuses=['Хэвийн','Засвар шаардлагатай','Засварт байгаа','Ашиглахыг хориглосон','Ашиглалтаас гарсан'];
+const types=['Өдөр тутмын ашиглалт','Урьдчилан сэргийлэх үйлчилгээ','Эвдрэл гэмтэл','Засвар үйлчилгээ','Сэлбэг солилт','Шалгалт / тохируулга','Шилжүүлэг'];
+const roles=['Инженер','Сувилагч','Эмч','Техникч'];
+const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const date=(d=new Date())=>{let a=new Date(d);return `${a.getFullYear()}-${String(a.getMonth()+1).padStart(2,'0')}-${String(a.getDate()).padStart(2,'0')}`};
+const shift=n=>{let d=new Date();d.setDate(d.getDate()+n);return date(d)};const today=()=>date();const stamp=()=>new Date().toISOString();
+const dt=s=>{let d=new Date(s);return Number.isNaN(+d)?'—':d.toLocaleString('mn-MN',{hour12:false})};
+function seed(){const ds=[['MP-001','Өвчтөний монитор','Mindray','uMEC 12','DEMO-M001','Эрчимт эмчилгээ','Хэвийн',25,'Б. Энх'],['MP-002','Дуслын шахуурга','B. Braun','Infusomat Space','DEMO-P002','Мэс засал','Засвар шаардлагатай',-3,'Д. Болд'],['MP-003','ЭКГ аппарат','Edan','SE-1200','DEMO-E003','Зүрх судас','Хэвийн',5,'Б. Энх'],['MP-004','Хүчилтөрөгч өтгөрүүлэгч','Yuwell','8F-5A','DEMO-O004','Дотрын тасаг','Засварт байгаа',14,'Д. Болд']];return {schema:1,devices:ds.map(x=>({id:uid(),code:x[0],name:x[1],maker:x[2],model:x[3],serial:x[4],department:x[5],status:x[6],next:shift(x[7]),owner:x[8],commissioned:'2025-01-15',note:'Жишээ өгөгдөл',updated:stamp()})),logs:[],audit:[],demo:true}}
+let storageOK=true, state, user=null, accounts=[];try{const raw=localStorage.getItem(KEY)||localStorage.getItem('medpass.v1.data');state=raw?JSON.parse(raw):seed();accounts=JSON.parse(localStorage.getItem(USERKEY)||localStorage.getItem('medpass.v2.accounts')||'[]');}catch(e){storageOK=false;state=seed()}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(state));storageOK=true;return true}catch(e){storageOK=false;return false}}
+function saveAccounts(){localStorage.setItem(USERKEY,JSON.stringify(accounts))}
+const admin=()=>user?.role==='Инженер';const technical=()=>admin()||user?.role==='Техникч';const allowedTypes=()=>technical()?types.filter(t=>t!=='Шилжүүлэг'):types.filter(x=>['Өдөр тутмын ашиглалт','Эвдрэл гэмтэл'].includes(x));
+const allowedPage=p=>p==='offline'&&cloudMode?true:p==='reports'?admin()||manager():p==='stock'?technical()||manager():!['audit','offline','staff'].includes(p)||admin();
+const allowedAction=op=>op.startsWith('mp')?( ['mpdeadline','mpimport','mpencrypt','mpdecrypt','mpbackups'].includes(op)?admin()&&!(cloudMode&&op==='mpdecrypt'):['mpexcel','mptemplate'].includes(op)?admin()||manager():['mpshift','mpshiftaccept'].includes(op)?!manager():true):cloudMode&&['clear','import','staffadd','stafftoggle'].includes(op)?false:manager()?['go','open','close','user','logout','simulate','print','qrshow','qrscan','qrstop','ticketview','fileget','csv'].includes(op):['add','edit','clear','export','import','csv','staffadd','stafftoggle','stocknew','handoffnew','checkedit'].includes(op)?admin():['stockmove','ticketnext'].includes(op)?technical():true;
+async function hashPassword(password,salt){const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveBits']);const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:new TextEncoder().encode(salt),iterations:120000,hash:'SHA-256'},key,256);return Array.from(new Uint8Array(bits),b=>b.toString(16).padStart(2,'0')).join('')}
+async function makeAccount(v){let salt=uid();return {id:uid(),username:v.username.trim().toLowerCase(),name:v.name.trim(),role:v.role,department:v.department.trim(),salt,hash:await hashPassword(v.password,salt),active:true}}
+async function initAccounts(){if(!accounts.length){accounts=await Promise.all([['engineer','Б. Энх','Инженер','Инженерийн алба'],['nurse','Д. Номин','Сувилагч','Эрчимт эмчилгээ'],['doctor','А. Тэмүүлэн','Эмч','Зүрх судас'],['manager','М. Удирдлага','Удирдлага','Захиргаа'],['tech','Д. Болд','Техникч','Инженерийн алба']].map(([username,name,role,department])=>makeAccount({username,name,role,department,password:'Demo1234'})));saveAccounts()}}
+function loginView(){document.querySelector('.shell').classList.add('hidden');$('loginScreen').classList.remove('hidden');$('loginError').textContent='';$('loginForm').reset();$('loginName').focus()}
+async function start(){loginView();try{await initAccounts();$('loginSubmit').disabled=false}catch(e){$('loginError').textContent='Нэвтрэлтийн хадгалалт эсвэл Web Crypto боломжгүй. Chrome/Edge, HTTPS эсвэл localhost ашиглана уу.'}}
+$('loginForm').onsubmit=async e=>{e.preventDefault();const f=e.target;const username=f.username.value.trim().toLowerCase();const account=accounts.find(a=>a.username===username&&a.active);$('loginSubmit').disabled=true;try{if(!account||await hashPassword(f.password.value,account.salt)!==account.hash){$('loginError').textContent='Нэвтрэх нэр, нууц үг буруу эсвэл эрх идэвхгүй.';return}user=account;page='home';selected=null;search='';filter='';logfilter='';audit('Системд нэвтэрсэн','Med Pass');persist();$('loginScreen').classList.add('hidden');document.querySelector('.shell').classList.remove('hidden');render()}catch(e){$('loginError').textContent='Нэвтрэх боломжгүй.'}finally{$('loginSubmit').disabled=false;f.password.value=''}};
+function logout(){if(!user)return;audit('Системээс гарсан','Med Pass');persist();user=null;if($('modal').open)$('modal').close();loginView()}
+if(!state.logs.length&&state.demo&&!state.audit.length){state.logs=state.devices.slice(0,3).map((d,i)=>({id:uid(),device:d.id,type:i===1?'Эвдрэл гэмтэл':'Урьдчилан сэргийлэх үйлчилгээ',date:shift(-i-2),description:i===1?'Дохиоллын ажиллагааг шалгах шаардлагатай.':'Үзлэг хийж, ажиллагааг шалгав.',parts:'',result:i===1?'Дахин шалгах':'Хэвийн',actor:'Жишээ ажилтан',role:'Инженер',created:stamp(),offline:false,from:'',to:''}));state.audit=state.logs.map(l=>({id:uid(),time:l.created,actor:l.actor,role:l.role,action:'Жишээ бүртгэл',target:state.devices.find(d=>d.id===l.device).code,offline:false}));}persist();
+let page='home', selected=null, sim=false, search='', filter='', logfilter='', toastTimer;const offline=()=>sim||!navigator.onLine;
+const navs=[['home','▦','Нүүр хуудас'],['devices','▣','Тоног төхөөрөмж'],['logs','≡','Ашиглалт, засвар'],['schedule','◷','Үйлчилгээний хуваарь'],['reports','▥','Тайлан, статистик'],['audit','◎','Хяналтын түүх'],['offline','⇄','Offline ба нөөц'],['staff','♙','Ажилтны бүртгэл'],['settings','⚙','Тохиргоо']];
+function toast(t){$('toast').textContent=t;$('toast').classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.add('hidden'),4200)}
+function audit(action,target){state.audit.unshift({id:uid(),time:stamp(),actor:user.name,role:user.role,accountId:user.id,username:user.username,department:user.department,action,target,offline:offline()})}
+function commit(message){const ok=persist();render();toast(ok?message:'Хадгалах боломжгүй. Өгөгдлөө JSON файлаар нөөцөлнө үү.');}
+function nav(p){if(!user||!allowedPage(p))return; audit('Хуудас үзсэн',navs.find(n=>n[0]===p)?.[2]||p);persist();page=p;selected=null;search='';filter='';logfilter='';$('sidebar').classList.remove('open');render()}
+function net(){ $('net').innerHTML=`<span class="dot ${offline()?'off':''}"></span>${offline()?(sim?'Offline · туршилт':'Сүлжээгүй горим'):'Сүлжээтэй горим'}`;$('demoToggle').textContent=sim?'Online горимд буцах':'Offline турших';$('storageState').textContent=storageOK?'Дотоод хадгалалт идэвхтэй':'⚠ Дотоод хадгалалт боломжгүй';$('sideStorage').textContent=storageOK?'Энэ хөтөчид хадгална':'Хадгалалтын алдаа';$('userBtn').textContent=user.name+' · '+user.role}
+function badge(s){return `<span class="badge ${s==='Хэвийн'?'good':['Ашиглалтаас гарсан','Ашиглахыг хориглосон'].includes(s)?'bad':'warn'}">${esc(s)}</span>`}
+function due(d){if(!d.next)return '<span class="muted">Товлоогүй</span>';return `<span class="badge ${d.next<today()?'bad':d.next<=shift(7)?'warn':'good'}">${esc(d.next)}${d.next<today()?' · Хоцорсон':''}</span>`}
+function head(t,sub,action=''){return `<div class="heading"><div><h1>${t}</h1><p class="muted">${sub}</p></div>${action}</div>`}
+function btn(label,act,cls=''){if(!allowedAction(act.split(':')[0])||(act.startsWith('go:')&&!allowedPage(act.split(':')[1])))return '';return `<button class="${cls}" data-act="${esc(act)}">${label}</button>`}
+function deviceCard(d){let logs=state.logs.filter(l=>l.device===d.id).sort((a,b)=>b.date.localeCompare(a.date)||b.created.localeCompare(a.created));return `<article class="device"><div class="devicebody"><div class="devhead"><div class="devicon">✚</div><div class="devname"><h3>${esc(d.name)}</h3><div class="muted tiny">${esc(d.code)} · ${esc(d.maker)} ${esc(d.model)}</div></div>${badge(d.status)}</div><div class="meta"><div><small>Тасаг</small><b>${esc(d.department)}</b></div><div><small>Серийн дугаар</small><b>${esc(d.serial||'—')}</b></div><div><small>Сүүлийн бүртгэл</small><b>${esc(logs[0]?.date||'—')}</b></div><div><small>Хариуцагч</small><b>${esc(d.owner||'—')}</b></div><div><small>Дараагийн үйлчилгээ</small><b>${due(d)}</b></div><div><small>Түүх</small><b>${logs.length} бүртгэл</b></div></div></div><div class="devicefoot">${btn('Бүртгэл нэмэх','log:'+d.id)}${btn('Паспорт нээх','open:'+d.id,'primary')}</div></article>`}
+function logsTable(ls,showDevice=true){if(!ls.length)return '<div class="empty">Одоогоор бүртгэл байхгүй.</div>';return `<div class="tablewrap"><table><thead><tr><th>Огноо</th>${showDevice?'<th>Төхөөрөмж</th>':''}<th>Төрөл / хийсэн ажил</th><th>Үр дүн</th><th>Хөтөлсөн</th></tr></thead><tbody>${ls.map(l=>`<tr><td>${esc(l.date)}${l.offline?'<div class="tiny muted">Offline</div>':''}</td>${showDevice?`<td>${esc(state.devices.find(d=>d.id===l.device)?.name||'—')}</td>`:''}<td><b>${esc(l.type)}</b><div class="preline">${esc(l.description)}</div>${l.parts?`<div class="tiny muted">Сэлбэг: ${esc(l.parts)}</div>`:''}${l.from||l.to?`<div class="tiny muted">${esc(l.from)} → ${esc(l.to)}</div>`:''}</td><td>${esc(l.result||'—')}</td><td>${esc(l.actor)}<div class="tiny muted">${esc(l.role)} · ${esc(l.username||"—")}<br>${esc(dt(l.created))}</div></td></tr>`).join('')}</tbody></table></div>`}
+const sortedLogs=()=>[...state.logs].sort((a,b)=>b.date.localeCompare(a.date)||b.created.localeCompare(a.created));
+function render(){if(!user)return;net();$('nav').innerHTML=navs.filter(n=>allowedPage(n[0])).map(([p,i,t])=>`<button data-nav="${p}" class="${(page===p||page==='detail'&&p==='devices')?'active':''}"><span class="ico">${i}</span>${t}</button>`).join('');let h='';const ds=state.devices, ls=sortedLogs();const upcoming=ds.filter(d=>d.next&&d.next<=shift(7)&&d.status!=='Ашиглалтаас гарсан');
+if(page==='home'){h=head('Нүүр хуудас','Тоног төхөөрөмжийн ашиглалт, засвар үйлчилгээний нэгдсэн бүртгэл',btn('+ Төхөөрөмж нэмэх','add','primary'));h+=`<div class="stats">${[['▣','Нийт төхөөрөмж',ds.length],['✓','Хэвийн ажиллагаатай',ds.filter(d=>d.status==='Хэвийн').length],['⚒','Засвар шаардлагатай / засварт',ds.filter(d=>['Засвар шаардлагатай','Засварт байгаа','Ашиглахыг хориглосон'].includes(d.status)).length],['◷','7 хоногт товлосон / хоцорсон',upcoming.length]].map(([i,t,n])=>`<div class="stat"><span class="symbol">${i}</span><div class="muted tiny">${t}</div><div class="number">${n}</div></div>`).join('')}</div><div class="panel"><div class="panelhead"><h2>Анхаарах үйлчилгээ</h2>${btn('Хуваарь харах','go:schedule','small')}</div>${upcoming.length?upcoming.map(d=>`<div class="panelhead" style="border-bottom:1px solid var(--line);padding:9px 0;margin:0"><div><b>${esc(d.name)}</b><div class="tiny muted">${esc(d.code)} · ${esc(d.department)}</div></div><div>${due(d)} ${btn('Нээх','open:'+d.id,'small')}</div></div>`).join(''):'<div class="empty">Ойрын хугацаанд товлосон үйлчилгээ байхгүй.</div>'}</div><div class="panelhead"><h2>Тоног төхөөрөмжийн паспорт</h2>${btn('Бүгдийг харах','go:devices','small')}</div><div class="devicegrid">${ds.slice(0,4).map(deviceCard).join('')||'<div class="empty">Төхөөрөмж нэмнэ үү.</div>'}</div><div class="panel" style="margin-top:20px"><h2>Сүүлийн бүртгэлүүд</h2>${logsTable(ls.slice(0,5))}</div>`}
+if(page==='devices'){h=head('Тоног төхөөрөмж','Цахим паспортын жагсаалт',btn('+ Төхөөрөмж нэмэх','add','primary'));h+=`<div class="filters"><input id="search" placeholder="Нэр, код, серийн дугаар, тасгаар хайх" value="${esc(search)}"><select id="filter"><option value="">Бүх төлөв</option>${statuses.map(s=>`<option ${filter===s?'selected':''}>${s}</option>`).join('')}</select></div><div id="deviceResults" class="devicegrid"></div>`}
+if(page==='detail'){let d=ds.find(x=>x.id===selected);if(!d){nav('devices');return}h=`<div class="back">${btn('← Төхөөрөмжийн жагсаалт','go:devices','small')}</div>`+head(esc(d.name),esc(d.code)+' · Техник ашиглалтын паспорт',`<div class="actions">${btn('Хэвлэх','print')}${btn('Засах','edit:'+d.id)}${btn('+ Бүртгэл нэмэх','log:'+d.id,'primary')}</div>`)+`<div class="panel"><div class="panelhead"><h2>Ерөнхий мэдээлэл</h2>${badge(d.status)}</div><div class="detailgrid">${[['Бүртгэлийн код',d.code],['Үйлдвэрлэгч',d.maker],['Загвар',d.model],['Серийн дугаар',d.serial],['Тасаг / байршил',d.department],['Хариуцагч',d.owner],['Ашиглалтад орсон',d.commissioned],['Дараагийн үйлчилгээ',d.next],['Тайлбар',d.note]].map(([a,b])=>`<div><span class="fieldlabel">${a}</span><b>${esc(b||'—')}</b></div>`).join('')}</div></div><div class="panel"><h2>Ашиглалт, засвар үйлчилгээний түүх</h2>${logsTable(ls.filter(l=>l.device===d.id),false)}</div>`}
+if(page==='logs'){h=head('Ашиглалт, засвар үйлчилгээ','Бүх төхөөрөмжийн үйл ажиллагааны түүх',btn('+ Бүртгэл нэмэх','log','primary'));h+=`<div class="filters"><select id="logfilter"><option value="">Бүх бүртгэлийн төрөл</option>${types.map(t=>`<option ${logfilter===t?'selected':''}>${t}</option>`).join('')}</select></div><div class="panel" id="logResults">${logsTable(ls.filter(l=>!logfilter||l.type===logfilter))}</div>`}
+if(page==='schedule'){h=head('Үйлчилгээний хуваарь','Товлосон засвар үйлчилгээ, үзлэгийн хугацаа');h+=`<div class="panel tablewrap"><table><thead><tr><th>Төхөөрөмж</th><th>Тасаг</th><th>Хугацаа</th><th>Төлөв</th><th></th></tr></thead><tbody>${[...ds].filter(d=>d.status!=='Ашиглалтаас гарсан').sort((a,b)=>(a.next||'9999').localeCompare(b.next||'9999')).map(d=>`<tr><td><b>${esc(d.name)}</b><div class="tiny muted">${esc(d.code)}</div></td><td>${esc(d.department)}</td><td>${due(d)}</td><td>${badge(d.status)}</td><td>${btn('Паспорт','open:'+d.id,'small')}</td></tr>`).join('')}</tbody></table>${!ds.length?'<div class="empty">Төхөөрөмж байхгүй.</div>':''}</div>`}
+if(page==='reports'){const n=ls.length;h=head('Тайлан, статистик','Бүртгэгдсэн өгөгдлөөс автоматаар тооцсон үзүүлэлт',btn('CSV тайлан татах','csv','primary'));h+=`<div class="stats">${[['Нийт бүртгэл',n],['Эвдрэл гэмтэл',ls.filter(l=>l.type==='Эвдрэл гэмтэл').length],['Засвар үйлчилгээ',ls.filter(l=>l.type==='Засвар үйлчилгээ').length],['Offline бүртгэл',ls.filter(l=>l.offline).length]].map(([t,v])=>`<div class="stat"><div class="muted tiny">${t}</div><div class="number">${v}</div></div>`).join('')}</div><div class="columns"><div class="panel"><h2>Бүртгэлийн төрлөөр</h2>${types.map(t=>{let k=ls.filter(l=>l.type===t).length;return `<div class="barrow"><span class="tiny">${t}</span><div class="bartrack"><div class="barfill" style="width:${n?k/n*100:0}%"></div></div><b>${k}</b></div>`}).join('')}</div><div class="panel"><h2>Төхөөрөмжийн төлөв</h2>${statuses.map(t=>{let k=ds.filter(d=>d.status===t).length;return `<div class="barrow"><span class="tiny">${t}</span><div class="bartrack"><div class="barfill" style="width:${ds.length?k/ds.length*100:0}%"></div></div><b>${k}</b></div>`}).join('')}</div></div>`}
+if(page==='audit'){h=head('Хяналтын түүх','Хэн, хэзээ ямар үйлдэл хийснийг энэ хөтөчид бүртгэнэ');h+=`<div class="notice">Туршилтын дотоод түүх. Дотоод бүртгэл: нэвтрэлт, гаралт, паспорт үзсэн болон өөрчилсөн үйлдлүүд. Серверийн өөрчлөлтөөс хамгаалсан аудит биш.</div><div class="panel tablewrap"><table><thead><tr><th>Хугацаа</th><th>Ажилтан / үүрэг</th><th>Үйлдэл</th><th>Объект</th><th>Горим</th></tr></thead><tbody>${[...state.audit].sort((a,b)=>b.time.localeCompare(a.time)).map(a=>`<tr><td>${esc(dt(a.time))}</td><td>${esc(a.actor)}<div class="tiny muted">${esc(a.role)} · ${esc(a.username||"—")}<br>${esc(a.department||"—")}</div></td><td>${esc(a.action)}</td><td>${esc(a.target)}</td><td>${a.offline?'Offline':'Online'}</td></tr>`).join('')}</tbody></table>${!state.audit.length?'<div class="empty">Түүх байхгүй.</div>':''}</div>`}
+if(page==='offline'){h=head('Offline ба нөөцлөлт','Интернэтгүй орчинд тасралтгүй бүртгэл хөтлөх');h+=`<div class="notice ${offline()?'warn':''}"><b>${offline()?'Сүлжээгүй горим идэвхтэй':'Сүлжээтэй горим'}</b><br>Бүх бүртгэл сүлжээ шаардахгүй. Серверийн автомат синк энэ хувилбарт байхгүй.</div><div class="stats"><div class="stat"><div class="muted tiny">Дотоод төхөөрөмж</div><div class="number">${ds.length}</div></div><div class="stat"><div class="muted tiny">Дотоод бүртгэл</div><div class="number">${ls.length}</div></div><div class="stat"><div class="muted tiny">Offline хөтөлсөн</div><div class="number">${ls.filter(l=>l.offline).length}</div></div><div class="stat"><div class="muted tiny">Серверийн синк</div><div class="number" style="font-size:20px">Байхгүй</div></div></div><div class="columns"><div class="panel"><h2>Нөөцлөх, сэргээх</h2><p>JSON файлд паспорт, бүртгэл, хяналтын түүхийг хадгална. Өөр компьютерт импортлох боломжтой. Импорт нь төхөөрөмж, ашиглалт болон нэмэлт модулийн бүртгэлийг солино. Хандалтын түүхийг нэгтгэнэ.</p><div class="actions">${btn('↓ JSON нөөц татах','export','primary')}${btn('↑ JSON сэргээх','import')}</div><p class="tiny muted" style="margin-top:12px">Файл шифрлэгдээгүй. Зөвхөн туршилтын өгөгдөл ашиглана уу.</p></div><div class="panel"><h2>Offline горим турших</h2><ol class="steps"><li>Offline турших товчийг дарна, эсвэл интернэтээ салгана.</li><li>Төхөөрөмж сонгон бүртгэл нэмнэ.</li><li>Хуудсаа дахин нээж хадгалсан бүртгэлээ шалгана.</li><li>Сүлжээ орсон ч мэдээлэл хэвээр байна; JSON файлаар шилжүүлнэ.</li></ol>${btn(sim?'Туршилтыг зогсоох':'Offline турших','simulate','primary')}</div></div><div class="panel"><h2>Бодит нэвтрүүлэлтийн санал</h2><p>IndexedDB → локал өөрчлөлтийн дараалал → HTTPS API → төвлөрсөн өгөгдлийн сан. Сүлжээ сэргэхэд баталгаажсан хэрэглэгчийн эрхээр синк хийж, давхардал ба зөрчлийг шийдвэрлэнэ. Энэ нь дараагийн шатны хөгжүүлэлт бөгөөд одоогоор ажиллахгүй.</p><p class="tiny muted" id="pwaState"></p></div>`}
+if(page==='staff'&&admin()){h=head('Ажилтны бүртгэл','Хэрэглэгчийн хувийн бүртгэл ба эрхийн удирдлага',btn('+ Ажилтан нэмэх','staffadd','primary'));h+=`<div class="notice">Туршилтын бүртгэлүүд зөвхөн энэ хөтөчид ажиллана. Нууц үг нөөц файлд орохгүй.</div><div class="panel tablewrap"><table><thead><tr><th>Ажилтан</th><th>Нэвтрэх нэр</th><th>Албан тушаал</th><th>Тасаг</th><th>Төлөв</th><th></th></tr></thead><tbody>${accounts.map(a=>`<tr><td>${esc(a.name)}</td><td>${esc(a.username)}</td><td>${esc(a.role)}</td><td>${esc(a.department)}</td><td>${a.active?'Идэвхтэй':'Идэвхгүй'}</td><td>${a.id===user.id?'Өөрийн эрх':btn(a.active?'Идэвхгүй болгох':'Идэвхжүүлэх','stafftoggle:'+a.id,'small')}</td></tr>`).join('')}</tbody></table></div>`}
+if(page==='settings'){h=head('Тохиргоо','Хувийн бүртгэл ба өгөгдлийн удирдлага');h+=`<div class="panel"><h2>Ажилтны мэдээлэл</h2><p>${esc(user.name)} · ${esc(user.role)}</p><p>${esc(user.username)} · ${esc(user.department)}</p>${btn('Системээс гарах','logout','primary')}<p class="tiny muted">Эрхийг инженер удирдана. Дотоод туршилтын нэвтрэлт.</p></div><div class="panel"><h2>Өгөгдөл</h2><p>Жишээ өгөгдлийг арилгаж цэвэр бүртгэл эхлүүлж болно. Эхлээд JSON нөөц татахыг зөвлөж байна.</p><div class="actions">${btn('JSON нөөц татах','export')}${btn('Бүх өгөгдлийг арилгах','clear','danger')}</div></div>`}
+$('content').innerHTML=(!storageOK?'<div class="notice warn">⚠ Хөтчийн хадгалалт боломжгүй. Энэ удаагийн мэдээлэл зөвхөн санах ойд байна. JSON нөөц татна уу.</div>':'')+(state.demo&&page==='home'?'<div class="notice"><b>Туршилтын мэдээлэл.</b> Доорх төхөөрөмж, бүртгэлүүд нь зөвхөн жишээ бөгөөд бодит эмнэлгийн өгөгдөл биш.</div>':'')+h;if(page==='devices')drawDevices();if(page==='offline')showPwa();}
+function drawDevices(){let q=search.trim().toLowerCase();$('deviceResults').innerHTML=state.devices.filter(d=>(!filter||d.status===filter)&&[d.name,d.code,d.serial,d.department,d.model,d.maker].join(' ').toLowerCase().includes(q)).map(deviceCard).join('')||'<div class="empty">Тохирох төхөөрөмж олдсонгүй.</div>'}
+function options(items,selected){return items.map(s=>`<option ${s===selected?'selected':''}>${esc(s)}</option>`).join('')}
+function inp(label,key,value='',req=false,type='text'){return `<label>${label}${req?' *':''}<input name="${key}" type="${type}" value="${esc(value)}" ${req?'required':''} maxlength="160"></label>`}
+function modal(title,body,handler){$('modal').innerHTML=`<form id="mform"><div class="modalhead"><h2>${title}</h2><button type="button" data-act="close" aria-label="Хаах">×</button></div><div class="modalbody">${body}</div><div class="modalfoot"><button type="button" data-act="close">Цуцлах</button><button class="primary" type="submit">Хадгалах</button></div></form>`;$('mform').onsubmit=e=>{e.preventDefault();handler(Object.fromEntries(new FormData(e.target)));};if(!$('modal').open)$('modal').showModal()}
+function deviceForm(id){if(!admin())return;let d=state.devices.find(x=>x.id===id)||{};modal(id?'Паспорт засах':'Шинэ төхөөрөмж бүртгэх',`<div class="formgrid">${inp('Бүртгэлийн код','code',d.code,true)}${inp('Төхөөрөмжийн нэр','name',d.name,true)}${inp('Үйлдвэрлэгч','maker',d.maker)}${inp('Загвар','model',d.model)}${inp('Серийн дугаар','serial',d.serial)}${inp('Тасаг / байршил','department',d.department,true)}${inp('Хариуцагч','owner',d.owner)}${inp('Ашиглалтад орсон огноо','commissioned',d.commissioned,false,'date')}${inp('Дараагийн үйлчилгээ','next',d.next,false,'date')}<label>Төлөв<select name="status">${options(statuses,d.status||statuses[0])}</select></label><label class="full">Тайлбар<textarea name="note" rows="3" maxlength="2000">${esc(d.note||'')}</textarea></label></div>`,v=>{for(let k in v)v[k]=v[k].trim();if(!v.code||!v.name||!v.department){toast('Заавал бөглөх талбарыг шалгана уу.');return}if(state.devices.some(x=>x.code.toLowerCase()===v.code.toLowerCase()&&x.id!==id)){toast('Энэ бүртгэлийн код давхцаж байна.');return}if(id&&((activeTicket(id)&&v.status!==d.status)||(d.status==='Ашиглахыг хориглосон'&&v.status!==d.status&&v.status!=='Ашиглалтаас гарсан'))){toast('Төлөвийг зөвхөн засварын дуудлагын баталгаажуулалтаар өөрчилнө.');return}let item={...d,...v,id:id||uid(),updated:stamp()};if(id)state.devices=state.devices.map(x=>x.id===id?item:x);else state.devices.push(item);audit(id?'Паспорт зассан':'Төхөөрөмж нэмсэн',v.code);$('modal').close();commit('Паспорт хадгалагдлаа.');})}
+function logForm(id){if(!state.devices.length){toast('Эхлээд төхөөрөмж бүртгэнэ үү.');return}let d=state.devices.find(x=>x.id===id)||state.devices[0];modal('Ашиглалт, засварын бүртгэл нэмэх',`<div class="notice">${offline()?'Offline бүртгэл · ':'Онлайн горим · '}Энэ хөтөчид хадгална. Хөтөлсөн: ${esc(user.name)} (${esc(user.role)})</div><div class="formgrid"><label class="full">Төхөөрөмж *<select name="device" id="logDevice">${state.devices.map(x=>`<option value="${esc(x.id)}" ${x.id===d.id?'selected':''}>${esc(x.code)} — ${esc(x.name)}</option>`).join('')}</select></label><label>Бүртгэлийн төрөл<select name="type" id="logType">${options(allowedTypes(),types[0])}</select></label>${inp('Үйлдэл хийсэн огноо','date',today(),true,'date')}<label class="full">Хийсэн ажил / эвдрэл гэмтлийн тайлбар *<textarea name="description" rows="3" required maxlength="3000"></textarea></label><label class="full">Сэлбэг хэрэгсэл, тоо ширхэг<textarea name="parts" rows="2" maxlength="1000"></textarea></label><label>Үр дүн<input name="result" placeholder="Жишээ: Хэвийн болсон" maxlength="300"></label><label>Төхөөрөмжийн шинэ төлөв<select name="newstatus"><option value="">Өөрчлөхгүй</option>${options(statuses,'')}</select></label><label class="full">Дараагийн үйлчилгээ (өөрчлөх бол)<input name="next" type="date"></label><div class="full formgrid hidden" id="transfer">${inp('Хаанаас / хэнээс','from',d.department)}${inp('Хаашаа / хэнд','to')}${inp('Шинэ хариуцагч (шаардлагатай бол)','newowner')}</div></div>`,v=>{let dev=state.devices.find(x=>x.id===v.device);if(!allowedTypes().includes(v.type)||!dev||!v.description.trim()){toast('Төхөөрөмж, тайлбар шаардлагатай.');return}if(v.type==='Шилжүүлэг'&&(!v.from.trim()||!v.to.trim())){toast('Хаанаас, хаашаа шилжүүлснийг бөглөнө үү.');return}let l={id:uid(),device:dev.id,type:v.type,date:v.date,description:v.description.trim(),parts:(v.parts||'').trim(),result:v.result.trim(),actor:user.name,role:user.role,accountId:user.id,username:user.username,department:user.department,created:stamp(),offline:offline(),from:v.type==='Шилжүүлэг'?v.from.trim():'',to:v.type==='Шилжүүлэг'?v.to.trim():''};if(v.date>today()){toast('Ирээдүйн огноогоор бүртгэхгүй.');return}state.logs.push(l);if(v.type==='Эвдрэл гэмтэл'&&dev.status!=='Ашиглалтаас гарсан'){dev.status='Ашиглахыг хориглосон';if(!activeTicket(dev.id))state.tickets.unshift({id:uid(),device:dev.id,priority:'Өндөр',description:l.description,status:ticketSteps[0],...actor3(),history:[{step:ticketSteps[0],note:l.description,...actor3()}]});}else if(technical()&&v.newstatus&&(admin()||['Засварт байгаа','Ашиглахыг хориглосон'].includes(v.newstatus))&&!activeTicket(dev.id)&&!(dev.status==='Ашиглахыг хориглосон'&&v.newstatus!==dev.status&&v.newstatus!=='Ашиглалтаас гарсан'))dev.status=v.newstatus;if(technical()&&v.next)dev.next=v.next;if(v.type==='Шилжүүлэг'){dev.department=v.to.trim();if(v.newowner.trim())dev.owner=v.newowner.trim()}dev.updated=stamp();audit(v.type,dev.code);$('modal').close();commit('Бүртгэл хадгалагдлаа.');});if(!technical()){for(const name of ['parts','newstatus','next']){$('mform').elements[name].disabled=true;$('mform').elements[name].closest('label').classList.add('hidden')}}$('logType').onchange=()=>{$('transfer').classList.toggle('hidden',$('logType').value!=='Шилжүүлэг')};$('logDevice').onchange=()=>{const x=state.devices.find(a=>a.id===$('logDevice').value);$('mform').elements.from.value=x?.department||''}}
+function userForm(){modal('Миний бүртгэл',`<p><b>${esc(user.name)}</b> · ${esc(user.role)}</p><p>${esc(user.username)} · ${esc(user.department)}</p><p class="tiny muted">Нэр, үүргийг өөрөө солих боломжгүй.</p>`,()=>{$('modal').close()})}
+function staffForm(){if(!admin())return;modal('Шинэ ажилтан бүртгэх',`<div class="formgrid">${inp('Овог, нэр','name','',true)}${inp('Нэвтрэх нэр','username','',true)}<label>Албан тушаал<select name="role">${options(roles,'Сувилагч')}</select></label>${inp('Тасаг / алба','department','',true)}<label class="full">Нууц үг (8-аас дээш тэмдэгт)<input type="password" name="password" minlength="8" required autocomplete="new-password"></label></div>`,async v=>{if(!admin()||!v.name.trim()||!v.department.trim()||!v.username.trim()||v.password.length<8||!roles.includes(v.role))return;if(!/^[a-zA-Z0-9._-]{3,40}$/.test(v.username.trim())){toast('Нэвтрэх нэр 3–40 латин үсэг, тоо, цэг, зураас байна.');return}if(accounts.some(a=>a.username===v.username.trim().toLowerCase())){toast('Нэвтрэх нэр давхцаж байна.');return}const actor=user.id;const submit=$('mform').querySelector('[type=submit]');submit.disabled=true;try{const a=await makeAccount(v);if(!admin()||user.id!==actor)return;accounts.push(a);try{saveAccounts()}catch(e){accounts.pop();throw e}audit('Ажилтан нэмсэн',a.username);$('modal').close();commit('Ажилтан бүртгэгдлээ.')}catch(e){toast('Ажилтны бүртгэл хадгалагдсангүй.')}finally{submit.disabled=false}})}
+function download(name,data,type){let u=URL.createObjectURL(new Blob([data],{type}));let a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function exportData(){download('MedPass-'+today()+'.json',JSON.stringify({format:'MedPass',...state,exported:stamp()},null,2),'application/json');toast('Нөөц файл үүсгэлээ. Хөтчийн таталтаа шалгана уу.')}
+function csv(){let row=a=>a.map(v=>'"'+String(v??'').replace(/^[=+\-@\t\r]/,"'$&").replace(/"/g,'""')+'"').join(',');let lines=[row(['Огноо','Код','Төхөөрөмж','Төрөл','Тайлбар','Сэлбэг','Үр дүн','Ажилтан','Үүрэг','Нэвтрэх нэр','Горим','Бүртгэсэн цаг']),...sortedLogs().map(l=>{let d=state.devices.find(x=>x.id===l.device);return row([l.date,d?.code,d?.name,l.type,l.description,l.parts,l.result,l.actor,l.role,l.username||'',l.offline?'Offline':'Online',l.created])})];download('MedPass-report-'+today()+'.csv','\ufeff'+lines.join('\r\n'),'text/csv;charset=utf-8');toast('CSV тайлан үүсгэлээ.')}
+function valid(x){const str=(o,ks)=>ks.every(k=>typeof o[k]==='string');const unique=arr=>new Set(arr.map(x=>x.id)).size===arr.length;return x&&x.format==='MedPass'&&x.schema===1&&['devices','logs','audit'].every(k=>Array.isArray(x[k]))&&x.devices.every(d=>d&&str(d,['id','code','name','maker','model','serial','department','status','next','owner','commissioned','note','updated'])&&/^[\w-]+$/.test(d.id)&&statuses.includes(d.status))&&unique(x.devices)&&x.logs.every(l=>l&&str(l,['id','device','type','date','description','parts','result','actor','role','created','from','to'])&&types.includes(l.type)&&typeof l.offline==='boolean'&&x.devices.some(d=>d.id===l.device))&&unique(x.logs)&&x.audit.every(a=>a&&str(a,['id','time','actor','role','action','target'])&&typeof a.offline==='boolean')&&unique(x.audit)}
+$('importFile').onchange=async e=>{let f=e.target.files[0];e.target.value='';if(!f||!admin())return;try{if(f.size>10000000)throw Error();let x=JSON.parse(await f.text());if(!valid(x)||!valid3(x)||!admin())throw Error();if(!confirm('Төхөөрөмж, ашиглалт болон нэмэлт модулийн бүртгэл солигдоно. Хандалтын түүх нэгтгэгдэнэ. Нөөцөлсөн эсэхээ шалгана уу. Үргэлжлүүлэх үү?'))return;state={schema:1,devices:x.devices,logs:x.logs,audit:[...new Map([...x.audit,...state.audit].map(a=>[a.id,a])).values()],demo:!!x.demo,...Object.fromEntries(extraArrays.map(k=>[k,x[k]||[]]))};audit('JSON нөөц сэргээсэн',f.name);nav('offline');commit('Нөөц өгөгдөл сэргээгдлээ.')}catch(e){toast('Файл буруу эсвэл Med Pass-ийн тохирох нөөц биш.')}};
+function action(a){if(!user)return;let [op,id]=a.split(':');if(!allowedAction(op)){toast('Энэ үйлдэл хийх эрхгүй.');return}switch(op){case 'logout':logout();break;case 'staffadd':staffForm();break;case 'stafftoggle':{let a=accounts.find(a=>a.id===id);if(!a||a.id===user.id)return;a.active=!a.active;try{saveAccounts()}catch(e){a.active=!a.active;toast('Хадгалж чадсангүй.');return}audit(a.active?'Эрх идэвхжүүлсэн':'Эрх идэвхгүй болгосон',a.username);commit('Эрх шинэчлэгдлээ.');break;}case 'go':nav(id);break;case 'open':{let d=state.devices.find(x=>x.id===id);if(!d)return;audit('Паспорт үзсэн',d.code+' · '+d.name);persist();selected=id;page='detail';render();break;}case 'add':deviceForm();break;case 'edit':deviceForm(id);break;case 'log':logForm(id);break;case 'close':$('modal').close();break;case 'user':userForm();break;case 'export':exportData();break;case 'import':$('importFile').click();break;case 'csv':csv();break;case 'simulate':sim=!sim;render();toast(sim?'Offline туршилт идэвхжлээ.':'Offline туршилт дууслаа.');break;case 'print':audit('Паспорт хэвлэх',state.devices.find(d=>d.id===selected)?.code||'');persist();window.print();break;case 'clear':if(confirm('Бүх төхөөрөмж, ашиглалтын бүртгэлийг арилгах уу? Хандалтын түүх үлдэнэ.')){state={schema:1,devices:[],logs:[],audit:state.audit,demo:false};audit('Өгөгдөл цэвэрлэсэн','Бүх бүртгэл');commit('Өгөгдөл цэвэрлэгдлээ.')}break;}}
+document.addEventListener('click',e=>{let n=e.target.closest('[data-nav]'),a=e.target.closest('[data-act]');if(n)nav(n.dataset.nav);if(a)action(a.dataset.act)});document.addEventListener('input',e=>{if(e.target.id==='search'){search=e.target.value;drawDevices()}});document.addEventListener('change',e=>{if(e.target.id==='filter'){filter=e.target.value;drawDevices()}if(e.target.id==='logfilter'){logfilter=e.target.value;$('logResults').innerHTML=logsTable(sortedLogs().filter(l=>!logfilter||l.type===logfilter))}});$('menu').onclick=()=>$('sidebar').classList.toggle('open');$('userBtn').onclick=userForm;$('logoutBtn').onclick=logout;$('demoToggle').onclick=()=>action('simulate');window.addEventListener('online',render);window.addEventListener('offline',render);
+let pwa='HTML файл: татаж авсан файлыг интернэтгүй шууд нээж болно. Хөтчийн file:// хадгалалт нь хөтчөөс хамаарна.';function showPwa(){if($('pwaState'))$('pwaState').textContent=pwa}if(location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'){if('serviceWorker'in navigator){pwa='Offline кэш тохируулж байна (PWA багц шаардлагатай).';navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{pwa='Offline кэш бэлэн. Энэ сайтаа өмнө нь ачаалсан хөтөчөөр сүлжээгүй дахин нээж болно.';showPwa()}).catch(()=>{pwa='Offline кэш идэвхжээгүй. Татаж авсан HTML файлаар ашиглана уу.';showPwa()})}}
+const QRCode3=(()=>{const mods={"./QR8bitByte":function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},"./QRBitBuffer":function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},"./QRErrorCorrectLevel":function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},"./QRMaskPattern":function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},"./QRMath":function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},"./QRMode":function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},"./QRPolynomial":function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},"./QRRSBlock":function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},"./QRUtil":function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},"./index":function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+}};const cache={};function require(id){if(!cache[id]){let m={exports:{}};cache[id]=m;mods[id](m,m.exports,require)}return cache[id].exports}return require("./index")})();
+// Med Pass modules
+const extraArrays=['tickets','checks','stock','movements','attachments','handoffs'];
+function normalize3(){for(const k of extraArrays)if(!Array.isArray(state[k]))state[k]=[];state.schema=1;}
+normalize3();
+roles.push('Удирдлага');
+const manager=()=>user?.role==='Удирдлага';
+const writeUser=()=>!!user&&!manager();
+const ticketSteps=['Мэдээлсэн','Хүлээн авсан','Оношилсон','Засварлаж байгаа','Баталгаажуулах','Хүлээлгэн өгсөн'];
+const priorities=['Ердийн','Өндөр','Яаралтай'];
+const deviceBy=id=>state.devices.find(d=>d.id===id);
+const actor3=()=>({actor:user.name,role:user.role,username:user.username,accountId:user.id,created:stamp(),offline:offline()});
+const activeTicket=id=>state.tickets.find(t=>t.device===id&&t.status!==ticketSteps[5]);
+const doptions=id=>state.devices.map(d=>`<option value="${esc(d.id)}" ${d.id===id?'selected':''}>${esc(d.code)} — ${esc(d.name)}</option>`).join('');
+const dselect=id=>`<label class="full">Төхөөрөмж *<select name="device">${doptions(id)}</select></label>`;
+const area=(label,name,req=true)=>`<label class="full">${label}<textarea name="${name}" rows="3" maxlength="2000" ${req?'required':''}></textarea></label>`;
+const table3=(headers,rows)=>`<div class="panel tablewrap"><table><thead><tr>${headers.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>${rows.length?'':'<div class="empty">Бүртгэл байхгүй.</div>'}</div>`;
+const person=x=>`${esc(x.actor)}<div class="tiny muted">${esc(x.role)} · ${esc(x.username||'')}<br>${esc(dt(x.created))}${x.offline?' · Offline':''}</div>`;
+const ticketBadge=t=>`<span class="badge ${t.status===ticketSteps[5]?'good':t.priority==='Яаралтай'?'bad':'warn'}">${esc(t.status)}</span>`;
+const basePage=allowedPage, baseAction=allowedAction;
+// Existing role predicates are adapted in the original script.
+navs.splice(2,0,['qr','▧','QR паспорт'],['tickets','⚒','Засварын дуудлага'],['checks','☑','Өдөр тутмын үзлэг']);
+navs.splice(navs.findIndex(n=>n[0]==='reports'),0,['stock','▤','Сэлбэгийн сан'],['handoffs','⇄','Хүлээлцэх акт'],['files','▱','Хавсралт']);
+function record3(d,type,description,result='',parts=''){state.logs.push({id:uid(),device:d.id,type,date:today(),description,parts,result,...actor3(),from:'',to:''});}
+function finish3(msg){$('modal').close();commit(msg)}
+function ticketForm(id){if(!writeUser()||!state.devices.length)return;modal('Эвдрэл гэмтэл мэдээлэх',`<div class="notice warn">Аюултай төхөөрөмжийг ашиглахгүй, бодит шошго байрлуулж хариуцсан ажилтанд мэдэгдэнэ. Энэ апп нь эмнэлгийн шуурхай дуудлагыг орлохгүй.</div><div class="formgrid">${dselect(id)}<label>Зэрэглэл<select name="priority">${options(priorities,'Өндөр')}</select></label>${area('Эвдрэл / шинж тэмдэг *','description')}</div>`,v=>{const d=deviceBy(v.device);if(!writeUser()||!d||!v.description.trim()||d.status==='Ашиглалтаас гарсан'||activeTicket(d.id)){toast('Идэвхтэй дуудлага байгаа, эсвэл төхөөрөмж ашиглалтаас гарсан.');return}let t={id:uid(),device:d.id,priority:v.priority,description:v.description.trim(),status:ticketSteps[0],...actor3(),history:[{step:ticketSteps[0],note:v.description.trim(),...actor3()}]};state.tickets.unshift(t);d.status='Ашиглахыг хориглосон';d.updated=stamp();record3(d,'Эвдрэл гэмтэл',t.description,'Ашиглахыг хориглосон');audit('Дуудлага үүсгэсэн',d.code);finish3('Дуудлага бүртгэгдлээ. Төхөөрөмжийг ашиглахгүй.');})}
+function ticketAdvance(id){let t=state.tickets.find(x=>x.id===id),d=deviceBy(t?.device);if(!technical()||!t||!d)return;let index=ticketSteps.indexOf(t.status),next=ticketSteps[index+1];if(!next||index>=4&&!admin())return;modal('Дуудлага · '+next,`<p><b>${esc(d.name)}</b> · ${esc(d.code)}</p><div class="formgrid">${area(index===4?'Шалгалт, хэмжилтийн үр дүн болон хүлээлгэн өгсөн мэдээлэл *':'Хийсэн ажил / тайлбар *','note')}${index===4?'<label class="full"><input style="width:auto" type="checkbox" name="verified" required> Үйлдвэрлэгчийн зааврын дагуу шаардлагатай шалгалтыг хийж, эрх бүхий инженер ашиглалтад буцаахыг баталгаажуулсан.</label>':''}</div>`,v=>{if(!technical()||!v.note.trim()||t.status!==ticketSteps[index]||index===4&&(!admin()||!v.verified))return;t.status=next;t.history.push({step:next,note:v.note.trim(),...actor3()});if(index===0)t.assignee=user.name;if(index>=1&&index<4)d.status='Засварт байгаа';if(index===4){d.status='Хэвийн';t.closed=stamp();record3(d,'Шалгалт / тохируулга',v.note.trim(),'Инженер баталгаажуулсан');}else record3(d,'Засвар үйлчилгээ',v.note.trim(),next);d.updated=stamp();audit('Дуудлага: '+next,d.code);finish3('Дуудлагын явц шинэчлэгдлээ.');})}
+function ticketView(id){let t=state.tickets.find(x=>x.id===id);if(!t)return;modal('Дуудлагын түүх',`<p>${esc(deviceBy(t.device)?.name)} · ${ticketBadge(t)}</p>${t.history.map(h=>`<div class="event3"><b>${esc(h.step)}</b><p>${esc(h.note)}</p>${person(h)}</div>`).join('')}`,()=>$('modal').close());$('mform').querySelector('[type=submit]').textContent='Хаах'}
+const defaultCheck=['Гадна бүрэн бүтэн байдал','Цахилгааны утас, залгуур','Дагалдах хэрэгсэл','Үйлдвэрлэгчийн зааврын дагуух ажиллагааны шалгалт'];
+function checkForm(id){if(!writeUser()||!state.devices.length)return;let d=deviceBy(id)||state.devices[0];modal('Өдөр тутмын үзлэг',`<div class="notice">Жишээ шалгах хуудас. Бодит төхөөрөмжийн үйлдвэрлэгчийн заавар, батлагдсан журмыг мөрдөнө. Үзлэг нь инженерийн зөвшөөрлийг орлохгүй.</div><div class="formgrid">${dselect(d.id)}<div id="checkItems" class="full"></div>${area('Тайлбар (доголдолтой бол заавал)','note',false)}</div>`,v=>{let dev=deviceBy(v.device),items=dev?.checkItems||defaultCheck;if(!writeUser()||!dev||items.some((_,i)=>!['Хэвийн','Доголдолтой','Шалгаагүй'].includes(v['c'+i])))return;let results=items.map((label,i)=>({label,result:v['c'+i]})),bad=results.some(x=>x.result==='Доголдолтой');if(bad&&!v.note.trim()){toast('Доголдлын тайлбар шаардлагатай.');return}let result=bad?'Доголдолтой':results.some(x=>x.result==='Шалгаагүй')?'Дутуу':'Хэвийн';state.checks.unshift({id:uid(),device:dev.id,results,result,note:v.note,...actor3()});record3(dev,'Өдөр тутмын ашиглалт',results.map(x=>x.label+': '+x.result).join('\n')+'\n'+v.note,result);if(bad&&dev.status!=='Ашиглалтаас гарсан'){dev.status='Ашиглахыг хориглосон';if(!activeTicket(dev.id))state.tickets.unshift({id:uid(),device:dev.id,priority:'Өндөр',description:v.note,status:ticketSteps[0],...actor3(),history:[{step:ticketSteps[0],note:'Үзлэг: '+v.note,...actor3()}]});}audit('Өдөр тутмын үзлэг',dev.code);finish3(bad?'Доголдол бүртгэгдлээ. Ашиглахгүй, инженерт мэдэгдэнэ үү.':'Үзлэг хадгалагдлаа.');});let draw=()=>{$('checkItems').innerHTML=(deviceBy($('mform').elements.device.value)?.checkItems||defaultCheck).map((x,i)=>`<label class="checkline3"><span>${esc(x)}</span><select required name="c${i}"><option value="">Сонгох</option>${options(['Хэвийн','Доголдолтой','Шалгаагүй'],'')}</select></label>`).join('')};$('mform').elements.device.onchange=draw;draw()}
+function checklistEdit(id){let d=deviceBy(id);if(!admin()||!d)return;modal('Шалгах хуудас тохируулах',`<p>Үйлдвэрлэгчийн зааварт тулгуурлан мөр тус бүрт нэг шалгалт бичнэ.</p><label><textarea name="items" required rows="7" maxlength="2000">${esc((d.checkItems||defaultCheck).join('\n'))}</textarea></label>`,v=>{let items=v.items.split('\n').map(x=>x.trim()).filter(Boolean);if(!admin()||!items.length||items.length>20){toast('1–20 шалгалт оруулна уу.');return}d.checkItems=items;audit('Шалгах хуудас тохируулсан',d.code);finish3('Шалгах хуудас хадгалагдлаа.')})}
+function stockForm(){if(!admin())return;modal('Сэлбэг бүртгэх',`<div class="formgrid">${inp('Сэлбэгийн код','code','',true)}${inp('Нэр','name','',true)}<label>Үлдэгдэл<input name="qty" type="number" min="0" max="1000000" step="1" required value="0"></label><label>Доод нөөц<input name="min" type="number" min="0" max="1000000" step="1" required value="1"></label><label>Нэгж үнэ (₮)<input name="price" type="number" min="0" max="1000000000" required value="0"></label></div>`,v=>{if(!admin()||!v.code.trim()||!v.name.trim()||state.stock.some(s=>s.code.toLowerCase()===v.code.trim().toLowerCase())){toast('Код давхцсан эсвэл мэдээлэл дутуу.');return}state.stock.push({id:uid(),code:v.code.trim(),name:v.name.trim(),qty:+v.qty,min:+v.min,price:+v.price});audit('Сэлбэг бүртгэсэн',v.code);finish3('Сэлбэг нэмэгдлээ.')})}
+function stockMove(id){let s=state.stock.find(x=>x.id===id);if(!technical()||!s)return;modal('Сэлбэгийн хөдөлгөөн',`<div class="formgrid"><p class="full">${esc(s.name)} · Үлдэгдэл ${s.qty}</p><label>Төрөл<select name="kind">${options(admin()?['Зарлага','Орлого']:['Зарлага'],'Зарлага')}</select></label><label>Тоо<input name="qty" type="number" min="1" max="1000000" step="1" required></label><label class="full">Төхөөрөмж (зарлагад заавал)<select name="device"><option value="">—</option>${doptions()}</select></label>${area('Тайлбар','note')}</div>`,v=>{let n=+v.qty,d=deviceBy(v.device);if(!technical()||!Number.isInteger(n)||n<1||!v.note.trim()||v.kind==='Орлого'&&!admin()||v.kind==='Зарлага'&&(!d||n>s.qty)){toast('Тоо, төхөөрөмж, үлдэгдлийг шалгана уу.');return}s.qty+=v.kind==='Орлого'?n:-n;state.movements.unshift({id:uid(),stock:s.id,device:d?.id||'',kind:v.kind,qty:n,cost:n*s.price,note:v.note,...actor3()});if(v.kind==='Зарлага')record3(d,'Сэлбэг солилт',v.note,'Сэлбэг зарлагадсан',s.name+' × '+n);audit('Сэлбэг '+v.kind,s.code);finish3('Үлдэгдэл шинэчлэгдлээ.')})}
+function handoffForm(id){if(!admin()||!state.devices.length)return;modal('Хүлээлцэх акт үүсгэх',`<div class="formgrid">${dselect(id)}${inp('Шилжүүлэх тасаг / байршил','to','',true)}<label>Хүлээн авах ажилтан<select name="receiver">${accounts.filter(a=>a.active&&a.id!==user.id&&a.role!=='Удирдлага').map(a=>`<option value="${esc(a.id)}">${esc(a.name)} · ${esc(a.role)}</option>`).join('')}</select></label>${area('Төхөөрөмжийн төлөв, иж бүрдэл','note')}</div>`,v=>{let d=deviceBy(v.device),a=accounts.find(a=>a.id===v.receiver&&a.active);if(!admin()||!d||!a||a.id===user.id||!v.to.trim()||!v.note.trim()||d.status!=='Хэвийн'||activeTicket(d.id)||state.handoffs.some(h=>h.device===d.id&&h.status==='Хүлээгдэж буй')){toast('Хэвийн төхөөрөмж, хүлээн авагч болон мэдээллээ шалгана уу.');return}state.handoffs.unshift({id:uid(),device:d.id,from:d.department,to:v.to.trim(),receiver:a.id,receiverName:a.name,note:v.note,status:'Хүлээгдэж буй',...actor3()});audit('Хүлээлцэх акт үүсгэсэн',d.code);finish3('Хүлээн авагч баталгаажуулахыг хүлээж байна.')})}
+function handoffAccept(id){let h=state.handoffs.find(x=>x.id===id),d=deviceBy(h?.device);if(!writeUser()||!h||!d||h.receiver!==user.id||h.status!=='Хүлээгдэж буй'||d.status!=='Хэвийн'||d.department!==h.from||activeTicket(d.id)){toast('Хүлээлцэх боломжгүй, төхөөрөмжийн төлөвийг шалгана уу.');return}if(!confirm('Төхөөрөмж, иж бүрдлийг бодитоор хүлээн авснаа баталгаажуулах уу?'))return;h.status='Хүлээн авсан';h.accepted=actor3();d.department=h.to;d.owner=user.name;record3(d,'Шилжүүлэг',h.from+' → '+h.to+' · '+h.note,'Хүлээн авсан');audit('Хүлээлцэх акт баталгаажуулсан',d.code);commit('Шилжүүлэг баталгаажлаа.')}
+function attachmentForm(id){if(!writeUser()||!state.devices.length)return;modal('Хавсралт нэмэх',`<div class="notice">Зөвхөн жишээ зураг, PDF. Өвчтөний мэдээлэл бүү оруул. Файл тус бүр 350 KB хүртэл, нийт 1.5 MB хүртэл.</div><div class="formgrid">${dselect(id)}<label>Төрөл<select name="kind">${options(['Эвдрэлийн зураг','Гарын авлага','Шалгалтын баримт','Бусад'],'Эвдрэлийн зураг')}</select></label><label class="full">Файл<input name="file" type="file" accept="image/png,image/jpeg,application/pdf" required></label></div>`,async v=>{let f=v.file,d=deviceBy(v.device),u=user?.id;if(!writeUser()||!d||!f||!['image/png','image/jpeg','application/pdf'].includes(f.type)||!f.size||f.size>350000||state.attachments.reduce((n,a)=>n+a.size,0)+f.size>1500000){toast('Файлын төрөл, хэмжээ эсвэл нийт хязгаарыг шалгана уу.');return}const data=await new Promise((res,rej)=>{let r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(f)}).catch(()=>null);if(!data||user?.id!==u||!writeUser())return;state.attachments.unshift({id:uid(),device:d.id,kind:v.kind,name:f.name,mime:f.type,size:f.size,data,...actor3()});audit('Хавсралт нэмсэн',d.code);finish3('Файл хадгалагдлаа.')})}
+function attachmentGet(id){let a=state.attachments.find(x=>x.id===id);if(!a||!/^data:(image\/(png|jpeg)|application\/pdf);base64,[A-Za-z0-9+/=]+$/.test(a.data))return;let bytes=Uint8Array.from(atob(a.data.split(',')[1]),c=>c.charCodeAt(0));download(a.name,bytes,a.mime);audit('Хавсралт татсан',a.name);persist()}
+function qrPayload(d){return /^https?:$/.test(location.protocol)?location.href.split('#')[0].split('?')[0]+'#passport='+encodeURIComponent(d.code):'MEDPASS:'+encodeURIComponent(d.code)}
+function qrSvg(text){let qr=new QRCode3(-1,1);qr.addData(text);qr.make();let n=qr.getModuleCount(),path='';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(qr.isDark(y,x))path+=`M${x+4} ${y+4}h1v1h-1z`;return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n+8} ${n+8}" width="220" height="220" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/><path d="${path}" fill="#000"/></svg>`}
+function qrShow(id){let d=deviceBy(id);if(!d)return;let svg=qrSvg(qrPayload(d));modal('QR паспорт · '+esc(d.code),`<div style="text-align:center">${svg}<h3>${esc(d.name)}</h3><p>${esc(d.code)}</p><p class="tiny muted">HTML файлд QR нь төхөөрөмжийн код. HTTPS сайтад паспортын холбоос. Уншуулсны дараа нэвтрэх эрх шаардана.</p></div>`,()=>{download(d.code.replace(/[^a-zA-Z0-9_-]/g,'_')+'-QR.svg',svg,'image/svg+xml');$('modal').close()});$('mform').querySelector('[type=submit]').textContent='QR шошго татах'}
+function qrOpen(raw){let text=raw.trim();try{if(text.includes('#passport='))text=decodeURIComponent(text.split('#passport=')[1]);else if(text.startsWith('MEDPASS:'))text=decodeURIComponent(text.slice(8));}catch(e){}let d=state.devices.find(d=>d.code.toLowerCase()===text.toLowerCase());if(!d){toast('Төхөөрөмж энэ хөтөчид байхгүй.');return false}action('open:'+d.id);return true}
+let scanStream=null,scanTimer=null;
+function stopScan(){clearTimeout(scanTimer);scanStream?.getTracks().forEach(t=>t.stop());scanStream=null;let v=$('qrVideo');if(v){v.srcObject=null;v.classList.add('hidden')}}
+async function startScan(){if(!('BarcodeDetector'in window)||!navigator.mediaDevices?.getUserMedia){toast('Камерын QR уншигч энэ хөтөчид дэмжигдэхгүй. Кодыг гараар оруулна уу.');return}try{stopScan();let stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'}}});if(page!=='qr'||!user){stream.getTracks().forEach(t=>t.stop());return}scanStream=stream;let v=$('qrVideo');v.classList.remove('hidden');v.srcObject=stream;await v.play();let detector=new BarcodeDetector({formats:['qr_code']});let tick=async()=>{if(!scanStream||page!=='qr'||!user){stopScan();return}try{let r=await detector.detect(v);if(r.length){stopScan();qrOpen(r[0].rawValue);return}}catch(e){}scanTimer=setTimeout(tick,350)};tick()}catch(e){stopScan();toast('Камер нээгдсэнгүй. Код оруулж болно.')}}
+function module3(p){let ds=state.devices;
+if(p==='tickets')return head('Засварын дуудлага','Эвдрэлээс хүлээлгэн өгөх хүртэлх явц',writeUser()?btn('+ Дуудлага','ticketnew','primary'):'')+`<div class="notice warn">Дуудлага мэдээлэхэд төхөөрөмж ашиглахыг хориглосон төлөвт орно. Инженерийн баталгаажуулалтаар ашиглалтад буцаана.</div>`+table3(['Төхөөрөмж / тайлбар','Зэрэглэл','Төлөв','Мэдээлсэн','Үйлдэл'],state.tickets.map(t=>[`${esc(deviceBy(t.device)?.name||'—')}<div class="tiny muted">${esc(t.description)}</div>`,esc(t.priority),ticketBadge(t),person(t),btn('Түүх','ticketview:'+t.id,'small')+' '+(technical()&&t.status!==ticketSteps[5]&&(t.status!==ticketSteps[4]||admin())?btn(ticketSteps[ticketSteps.indexOf(t.status)+1],'ticketnext:'+t.id,'small primary'):'')]));
+if(p==='checks')return head('Өдөр тутмын үзлэг','Хэн, хэзээ шалгасныг паспортод хадгална',writeUser()?btn('+ Үзлэг','checknew','primary'):'')+table3(['Төхөөрөмж','Үр дүн','Шалгасан','Шалгалтын мэдээлэл'],state.checks.map(c=>[esc(deviceBy(c.device)?.name),`<span class="badge ${c.result==='Хэвийн'?'good':c.result==='Доголдолтой'?'bad':'warn'}">${esc(c.result)}</span>`,person(c),c.results.map(x=>esc(x.label)+': '+esc(x.result)).join('<br>')+'<div>'+esc(c.note)+'</div>']));
+if(p==='stock')return head('Сэлбэгийн сан','Үлдэгдэл, хөдөлгөөн, зарцуулалтын бүртгэл',btn('+ Сэлбэг нэмэх','stocknew','primary'))+table3(['Код / нэр','Үлдэгдэл','Доод нөөц','Нэгж үнэ','Үйлдэл'],state.stock.map(s=>[esc(s.code)+' · '+esc(s.name),`<span class="badge ${s.qty<=s.min?'bad':'good'}">${s.qty}</span>`,s.min,s.price.toLocaleString()+' ₮',btn('Орлого / зарлага','stockmove:'+s.id,'small')]))+'<h2>Сүүлийн хөдөлгөөн</h2>'+table3(['Сэлбэг','Төрөл / тоо','Төхөөрөмж','Зардал','Ажилтан'],state.movements.map(m=>[esc(state.stock.find(s=>s.id===m.stock)?.name),esc(m.kind)+' × '+m.qty,esc(deviceBy(m.device)?.name||'—'),m.cost.toLocaleString()+' ₮',person(m)]));
+if(p==='handoffs')return head('Хүлээлцэх акт','Хоёр ажилтан баталгаажуулсны дараа байршил солигдоно',btn('+ Шилжүүлэг','handoffnew','primary'))+table3(['Төхөөрөмж','Хаанаас → хаашаа','Илгээгч','Хүлээн авагч','Төлөв'],state.handoffs.map(h=>[esc(deviceBy(h.device)?.name),esc(h.from)+' → '+esc(h.to)+'<div class="tiny muted">'+esc(h.note)+'</div>',person(h),esc(h.receiverName)+(h.accepted?'<br>'+esc(dt(h.accepted.created)):''),esc(h.status)+' '+(user.id===h.receiver&&h.status==='Хүлээгдэж буй'?btn('Хүлээн авах','handoffaccept:'+h.id,'small primary'):'')]));
+if(p==='files')return head('Хавсралт','Төхөөрөмжтэй холбоотой баримт, зураг, PDF',btn('+ Хавсралт','filenew','primary'))+table3(['Төхөөрөмж','Файл','Төрөл','Ажилтан',''],state.attachments.map(a=>[esc(deviceBy(a.device)?.name),esc(a.name)+'<div class="tiny muted">'+Math.ceil(a.size/1024)+' KB</div>',esc(a.kind),person(a),btn('Татах','fileget:'+a.id,'small')]));
+if(p==='qr')return head('QR паспорт','Төхөөрөмжийн шошго үүсгэх, код уншуулах')+`<div class="panel"><h2>QR код уншуулах</h2><p class="muted">Камераар эсвэл QR-аас уншсан код / холбоосыг оруулна. Камерын дэмжлэг хөтчөөс хамаарна.</p><form id="qrForm" class="actions"><input id="qrText" placeholder="MP-001 эсвэл QR холбоос" required style="flex:1;min-width:160px"><button type="submit" class="primary">Паспорт нээх</button></form><div class="actions" style="margin-top:10px">${btn('Камер нээх','qrscan')}${btn('Камер хаах','qrstop')}</div><video id="qrVideo" muted playsinline class="hidden" style="max-width:100%;width:340px;margin-top:12px"></video></div>`+table3(['Код','Төхөөрөмж','Шошго'],ds.map(d=>[esc(d.code),esc(d.name),btn('QR үүсгэх','qrshow:'+d.id,'small')]));
+return ''}
+const originalRender=render;render=function(){if(!user){stopScan();return}normalize3();stopScan();originalRender();let content=$('content');let custom=module3(page);if(custom)content.innerHTML=custom;if(page==='qr')$('qrForm').onsubmit=e=>{e.preventDefault();qrOpen($('qrText').value)};if(page==='home'){let open=state.tickets.filter(t=>t.status!==ticketSteps[5]).length;content.insertAdjacentHTML('afterbegin',`<div class="notice"><b>Med Pass</b> · ${open} нээлттэй дуудлага · ${state.devices.filter(d=>d.status==='Ашиглахыг хориглосон').length} ашиглахыг хориглосон · ${state.checks.filter(c=>date(c.created)===today()).length} өнөөдрийн үзлэг ${btn('Дуудлага харах','go:tickets','small')}</div>`)}if(page==='detail'){let d=deviceBy(selected);if(d){content.insertAdjacentHTML('beforeend',`<div class="panel"><h2>Паспортын нэмэлт боломжууд</h2><div class="actions">${btn('QR шошго','qrshow:'+d.id)}${btn('Эвдрэл мэдээлэх','ticketnew:'+d.id)}${btn('Өдөр тутмын үзлэг','checknew:'+d.id)}${btn('Үзлэг тохируулах','checkedit:'+d.id)}${btn('Хүлээлцэх акт','handoffnew:'+d.id)}${btn('Хавсралт','filenew:'+d.id)}</div><p class="tiny muted">${activeTicket(d.id)?'Идэвхтэй засварын дуудлага байна.':'Идэвхтэй дуудлага байхгүй.'}</p></div>`);}}if(page==='reports'){let closed=state.tickets.filter(t=>t.closed),avg=closed.length?closed.reduce((n,t)=>n+(new Date(t.closed)-new Date(t.created))/3600000,0)/closed.length:0;content.insertAdjacentHTML('beforeend',`<div class="panel"><h2>Засварын гүйцэтгэл</h2><div class="stats"><div class="stat">Хаасан дуудлага<div class="number">${closed.length}</div></div><div class="stat">Дундаж хугацаа (цаг)<div class="number">${closed.length?avg.toFixed(1):'—'}</div></div><div class="stat">Сэлбэгийн зарлага (₮)<div class="number">${state.movements.filter(m=>m.kind==='Зарлага').reduce((n,m)=>n+m.cost,0).toLocaleString()}</div></div><div class="stat">Үзлэг<div class="number">${state.checks.length}</div></div></div></div>`)}if(page==='offline')content.insertAdjacentHTML('afterbegin',`<div class="panel"><h2>Offline бүртгэлийн дараалал</h2><p>${state.audit.filter(a=>a.offline).length} offline үйлдэл энэ хөтөчид хадгалагдсан. JSON нөөцөд нэмэлт модулиуд орно. Сервер байхгүй тул автоматаар синк хийсэн гэж тэмдэглэхгүй.</p><div class="actions">${btn('JSON нөөц татах','export','primary')}</div></div>`);};
+const originalAction=action;action=function(a){if(!user)return;let [op,id]=a.split(':');if(!allowedAction(op))return;const ops={ticketnew:ticketForm,ticketnext:ticketAdvance,ticketview:ticketView,checknew:checkForm,checkedit:checklistEdit,stocknew:stockForm,stockmove:stockMove,handoffnew:handoffForm,handoffaccept:handoffAccept,filenew:attachmentForm,fileget:attachmentGet,qrshow:qrShow,qrscan:startScan,qrstop:stopScan};if(ops[op])ops[op](id);else{if(op==='go'||op==='logout'||op==='open')stopScan();originalAction(a);if(op==='clear'){normalize3();persist();render()}}};
+// Deep link after login, never bypasses local login.
+const originalLogin=$('loginForm').onsubmit;$('loginForm').onsubmit=async e=>{await originalLogin(e);if(user&&location.hash.startsWith('#passport='))qrOpen(location.hash)};
+
+const init2=initAccounts;initAccounts=async function(){await init2();for(const [username,name,role,department] of [['manager','М. Удирдлага','Удирдлага','Захиргаа'],['tech','Д. Болд','Техникч','Инженерийн алба']]){if(!accounts.some(a=>a.username===username))accounts.push(await makeAccount({username,name,role,department,password:'Demo1234'}));}saveAccounts();};
+function valid3(x){const safe=o=>o&&typeof o.id==='string'&&/^[\w-]+$/.test(o.id);const strings=(o,keys)=>keys.every(k=>typeof o[k]==='string');const hasDevice=o=>x.devices.some(d=>d.id===o.device);const who=o=>strings(o,['actor','role','username','created'])&&typeof o.offline==='boolean';const num=n=>typeof n==='number'&&Number.isFinite(n)&&n>=0;for(const k of extraArrays){if(x[k]===undefined)continue;if(!Array.isArray(x[k])||!x[k].every(safe)||new Set(x[k].map(a=>a.id)).size!==x[k].length)return false;}return x.devices.every(d=>d.checkItems===undefined||Array.isArray(d.checkItems)&&d.checkItems.length>0&&d.checkItems.length<=20&&d.checkItems.every(t=>typeof t==='string'))&&(x.tickets||[]).every(t=>hasDevice(t)&&who(t)&&strings(t,['description','status','priority'])&&ticketSteps.includes(t.status)&&priorities.includes(t.priority)&&Array.isArray(t.history)&&t.history.every(h=>h&&who(h)&&strings(h,['step','note'])))&&(x.checks||[]).every(c=>hasDevice(c)&&who(c)&&strings(c,['result','note'])&&Array.isArray(c.results)&&c.results.every(r=>r&&strings(r,['label','result'])))&&(x.stock||[]).every(s=>strings(s,['code','name'])&&[s.qty,s.min,s.price].every(num))&&(x.movements||[]).every(m=>who(m)&&strings(m,['stock','device','kind','note'])&&num(m.qty)&&num(m.cost))&&(x.handoffs||[]).every(h=>hasDevice(h)&&who(h)&&strings(h,['from','to','receiver','receiverName','note','status'])&&(!h.accepted||who(h.accepted)))&&(x.attachments||[]).every(a=>hasDevice(a)&&who(a)&&strings(a,['kind','name','mime','data'])&&num(a.size)&&a.size<=350000&&/^data:(image\/(png|jpeg)|application\/pdf);base64,[A-Za-z0-9+/=]+$/.test(a.data));}
+
+// Cloud pilot: separate demo and authenticated workspaces.
+const cloudKeys=['devices','logs','audit',...extraArrays];
+const clone=v=>JSON.parse(JSON.stringify(v));
+const stable=v=>v===null||typeof v!=='object'?JSON.stringify(v):Array.isArray(v)?'['+v.map(stable).join(',')+']':'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+stable(v[k])).join(',')+'}';
+const eq=(a,b)=>stable(a)===stable(b);
+const emptyCloud=()=>({schema:1,demo:false,...Object.fromEntries(cloudKeys.map(k=>[k,[]]))});
+const configKey='medpass.cloud.config';let cfg={};try{cfg=JSON.parse(localStorage.getItem(configKey)||'{}')}catch{}
+let cloudMode=false, session=null, workspace=null, working=false, syncError='', lastSync='', timer=null, demoState=null,demoAccounts=null;
+const basePersist=persist,baseLogin=$('loginForm').onsubmit,baseLogout=logout,baseRender=render,baseAction2=action;
+const cloudCacheKey=email=>'medpass.cloud.cache.'+encodeURIComponent(cfg.url)+'|'+encodeURIComponent(email.toLowerCase());
+function cloudConfig(){let url=$('cloudUrl').value.trim().replace(/\/$/,'');let key=$('cloudKey').value.trim();if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(url)||!/^sb_publishable_[A-Za-z0-9_-]+$/.test(key))throw Error('Supabase Project URL болон sb_publishable_ түлхүүр оруулна. Secret key ашиглахгүй.');return {url,key};}
+function saveWorkspace(){if(!workspace)return false;try{workspace.local=clone(state);localStorage.setItem(cloudCacheKey(workspace.email),JSON.stringify(workspace));storageOK=true;return true}catch(e){storageOK=false;return false}}
+function pending(){return !!workspace&&!eq(state,workspace.base)}
+function countPending(){if(!workspace)return 0;return cloudKeys.reduce((n,k)=>{let old=new Map(workspace.base[k].map(x=>[x.id,x]));return n+state[k].filter(x=>!eq(x,old.get(x.id))).length+workspace.base[k].filter(x=>!state[k].some(y=>y.id===x.id)).length},0)}
+function schedule(){clearTimeout(timer);if(cloudMode&&user&&!offline())timer=setTimeout(()=>syncCloud(),700)}
+persist=function(){if(!cloudMode)return basePersist();let ok=saveWorkspace();if(ok)schedule();return ok};
+function setMode(){let isCloud=$('modeChoice').value==='cloud';$('cloudConfig').classList.toggle('hidden',!isCloud);$('demoInfo').classList.toggle('hidden',isCloud);$('loginName').placeholder=isCloud?'name@example.com':'engineer';$('loginLabel').textContent=isCloud?'И-мэйл':'Нэвтрэх нэр';$('loginName').type=isCloud?'email':'text';}
+$('modeChoice').onchange=setMode;$('cloudUrl').value=cfg.url||'';$('cloudKey').value=cfg.key||'';if(cfg.url)$('modeChoice').value='cloud';setMode();
+const priorLoginView=loginView;loginView=function(){priorLoginView();$('cloudUrl').value=cfg.url||'';$('cloudKey').value=cfg.key||'';if(cfg.url)$('modeChoice').value='cloud';setMode();};
+async function request(path,body,token){let headers={apikey:cfg.key,'Content-Type':'application/json'};if(token)headers.Authorization='Bearer '+token;let res=await fetch(cfg.url+path,{method:'POST',headers,body:JSON.stringify(body),cache:'no-store',signal:AbortSignal.timeout(15000)});let data=await res.json().catch(()=>({}));if(!res.ok){let e=Error(data.message||data.msg||data.error_description||('HTTP '+res.status));e.status=res.status;throw e}return data;}
+async function signIn(email,password){let r=await request('/auth/v1/token?grant_type=password',{email,password});session={access:r.access_token,refresh:r.refresh_token,expires:Date.now()+r.expires_in*1000,id:r.user.id};}
+async function token(){if(!session)throw Error('Сервертэй дахин нэвтрэх шаардлагатай.');if(Date.now()>session.expires-60000){let r=await request('/auth/v1/token?grant_type=refresh_token',{refresh_token:session.refresh});session={access:r.access_token,refresh:r.refresh_token,expires:Date.now()+r.expires_in*1000,id:r.user.id}}return session.access;}
+async function rpc(name,body={}){return request('/rest/v1/rpc/'+name,body,await token())}
+function readCache(email){try{let c=JSON.parse(localStorage.getItem(cloudCacheKey(email))||'null');return c&&c.email===email&&c.base&&c.local&&c.profile?c:null}catch{return null}}
+function checkRemote(r){if(!r||!Number.isInteger(r.revision)||!r.profile||!Array.isArray(r.staff)||!r.data||!cloudKeys.every(k=>Array.isArray(r.data[k])))throw Error('Серверийн бүтэц буруу. schema.sql ажиллуулсан эсэхийг шалгана уу.');return r;}
+function setRemote(r){workspace.revision=r.revision;workspace.base=clone(r.data);workspace.profile=r.profile;workspace.staff=r.staff;accounts=r.staff;user=r.profile;state=clone(r.data);lastSync=stamp();workspace.lastSync=lastSync;saveWorkspace()}
+function enterCloud(){page='home';selected=null;search='';filter='';logfilter='';$('loginScreen').classList.add('hidden');document.querySelector('.shell').classList.remove('hidden');audit('Системд нэвтэрсэн','Med Pass');persist();render();if(location.hash.startsWith('#passport='))qrOpen(location.hash)}
+$('loginForm').onsubmit=async e=>{if($('modeChoice').value!=='cloud')return baseLogin(e);e.preventDefault();const f=e.target,email=f.username.value.trim().toLowerCase(),password=f.password.value;$('loginSubmit').disabled=true;$('loginError').textContent='';try{cfg=cloudConfig();if(!$('trustedDevice').checked)throw Error('Зөвхөн өөрийн итгэмжлэгдсэн төхөөрөмж дээр үүлэн горим туршина.');if(!crypto.subtle)throw Error('HTTPS эсвэл localhost шаардлагатай.');localStorage.setItem(configKey,JSON.stringify(cfg));let cached=readCache(email),r=null;session=null;syncError='';if(navigator.onLine){await signIn(email,password);r=checkRemote(await rpc('mp_read'));if(r.profile.id!==session.id)throw Error('Хэрэглэгчийн мэдээлэл тохирохгүй.');if(cached&&cached.profile.id!==r.profile.id)cached=null;}else{if(!cached||Date.now()>cached.offlineUntil||await hashPassword(password,cached.salt)!==cached.hash)throw Error('Offline нэвтрэх эрх байхгүй эсвэл хугацаа дууссан. Эхлээд онлайн нэвтэрнэ үү.');}
+ demoState=state;demoAccounts=accounts;cloudMode=true;workspace=cached||{email,base:clone(r.data),local:clone(r.data),revision:r.revision,profile:r.profile,staff:r.staff};if(r){workspace.salt=uid();workspace.hash=await hashPassword(password,workspace.salt);workspace.offlineUntil=Date.now()+24*3600000;workspace.profile=r.profile;workspace.staff=r.staff;if(eq(workspace.local,workspace.base)){workspace.base=clone(r.data);workspace.local=clone(r.data);workspace.revision=r.revision;workspace.lastSync=stamp();}}
+ state=clone(workspace.local);accounts=workspace.staff;user=workspace.profile;lastSync=workspace.lastSync||'';saveWorkspace();enterCloud();if(r)schedule();
+}catch(err){session=null;if(cloudMode){cloudMode=false;state=demoState;accounts=demoAccounts;user=null;workspace=null;loginView()}$('loginError').textContent=err.message||'Нэвтрэх боломжгүй.'}finally{$('loginSubmit').disabled=false;f.password.value=''}};
+// Auto merge only independent append-only events. Competing operational changes stop for review.
+function mergeRemote(base,local,remote){let out=clone(remote),localOps=cloudKeys.filter(k=>k!=='audit'&&!eq(base[k],local[k])),remoteOps=cloudKeys.filter(k=>k!=='audit'&&!eq(base[k],remote[k]));if(localOps.length&&remoteOps.length)return null;for(let k of localOps)out[k]=clone(local[k]);let existing=new Set(remote.audit.map(x=>x.id)),baseIds=new Set(base.audit.map(x=>x.id));out.audit=[...local.audit.filter(x=>!existing.has(x.id)&&!baseIds.has(x.id)),...remote.audit];return out;}
+async function syncCloud(){if(!cloudMode||!user||working||offline())return;if($('modal').open)return;working=true;syncError='';let me=user.id;updateSyncUI();try{let r=checkRemote(await rpc('mp_read'));if(!cloudMode||user?.id!==me)return;if(r.profile.id!==me)throw Error('Нэвтрэлт өөрчлөгдсөн.');if(!eq(r.profile,user)){session=null;throw Error('Хэрэглэгчийн эрх шинэчлэгдсэн. Дахин нэвтэрнэ үү.');}let old=clone(state),next=mergeRemote(workspace.base,old,r.data);if(!next)throw Error('Зөрчил: өөр ажилтан мөн мэдээлэл өөрчилсөн. Дотоод бүртгэлийг нөөцлөөд инженерээр шалгуулна уу.');let result=r;if(!eq(next,r.data)){result=await rpc('mp_commit',{expected_revision:r.revision,new_data:next});if(!result.ok)throw Error('Синк хийх үед серверийн мэдээлэл өөрчлөгдсөн. Дахин синк хийнэ үү.');result=checkRemote(result);}
+ if(!cloudMode||user?.id!==me)return;let latest=state;let changedDuring=!eq(old,latest);if(changedDuring){let combined=mergeRemote(old,latest,result.data);if(!combined)throw Error('Синк явагдах үед шинэ бүртгэл үүссэн. Дахин синк хийнэ үү.');workspace.base=clone(result.data);workspace.revision=result.revision;workspace.staff=result.staff;accounts=result.staff;state=combined;lastSync=stamp();workspace.lastSync=lastSync;saveWorkspace();schedule();}else setRemote(result);if(!$('modal').open)render();
+}catch(e){syncError=e.message||'Серверт холбогдсонгүй.';if(e.status===401||e.status===403)session=null;}finally{working=false;updateSyncUI()}}
+function updateSyncUI(){let el=$('cloudStatus');if(!el)return;el.textContent=cloudMode?(working?'Синк хийж байна…':syncError?'⚠ '+syncError:pending()?'Хүлээгдэж буй өөрчлөлт: '+countPending():lastSync?'Сервертэй ижил · '+dt(lastSync):'Синк хүлээгдэж байна'):'Дотоод туршилтын горим';el.style.color=syncError?'#a32929':'';}
+function cloudPanel(){return `<div class="panel"><h2>Өгөгдлийн сан ба Offline</h2><p><b>${cloudMode?'Supabase · нэгдсэн өгөгдлийн сан':'Дотоод туршилт'}</b></p><div id="cloudStatus" role="status" style="overflow-wrap:anywhere"></div>${cloudMode?`<p class="tiny muted">Серверийн хувилбар: ${workspace.revision} · Автомат синк 15 секунд тутам, сүлжээ сэргэхэд. Нэвтрэлт дууссан бол дахин нэвтэрнэ.</p><div class="actions"><button data-cloud="sync" class="primary">⇄ Одоо синк хийх</button><button data-cloud="backup">↓ Миний дотоод нөөц</button><button data-cloud="pull">Серверийн мэдээлэл сэргээх</button></div><p class="tiny muted">Зөрчил гарвал нөөцөө татаж, инженертэй шалгана. Сэргээх нь илгээгдээгүй өөрчлөлтийг арилгана. Нөөц файл шифрлэгдээгүй.</p>`:'<p>Үүлэн горимыг ашиглахын тулд гараад нэвтрэх дэлгэцээс Supabase сонгож тохируулна.</p>'}</div>`}
+render=function(){baseRender();if(!user)return;let c=$('content');if(page==='offline'){c.innerHTML=head('Offline ба синк','Дотоод хадгалалт ба серверийн холболт')+cloudPanel()+`<div class="panel"><h2>Offline горим</h2><p>Сүлжээгүй үед бүртгэлээ тухайн төхөөрөмжид хадгална. Үүлэн горимд өмнө нь баталгаажсан ажилтан 24 цагийн дотор offline нэвтрэх боломжтой. Сүлжээ сэргэхэд баталгаатай сессээр синк хийнэ.</p><p class="tiny muted" id="pwaState">${esc(pwa)}</p><div class="actions">${btn('JSON нөөц татах','export')}${cloudMode?'':btn('JSON сэргээх','import')}${btn('Offline турших','simulate')}</div></div>`;}else if(page==='home'||page==='settings')c.insertAdjacentHTML('afterbegin',cloudPanel());if(cloudMode){$('storageState').textContent='Үүлэн горим · '+(offline()?'Offline':'Online');$('sideStorage').textContent='Supabase · дотоод кэш';if(page==='staff')c.innerHTML=head('Ажилтны бүртгэл','Үүлэн хэрэглэгчийн эрхийг сервер дээр удирдана')+`<div class="notice">Supabase Authentication → Users, дараа нь SQL Editor-оор mp_profiles бүртгэл нэмнэ. Клиентээс эрх өөрчлөх боломжгүй.</div>`+table3(['Нэр','И-мэйл','Албан тушаал','Тасаг'],accounts.map(a=>[esc(a.name),esc(a.username),esc(a.role),esc(a.department)]));if(page==='audit'){let notice=c.querySelector('.notice');if(notice)notice.textContent='Синк хийсэн хэрэглэгчийн үйлдлийн түүх. Сервер mp_sync_audit хүснэгтэд баталгаажсан илгээлтийн бүртгэлийг тусад нь хадгална.';} }updateSyncUI();};
+action=function(a){if(cloudMode&&['clear','import','staffadd','stafftoggle'].includes(a.split(':')[0])){toast('Үүлэн горимд энэ үйлдэл серверийн удирдлагаар хийгдэнэ.');return;}baseAction2(a);if(a==='simulate')schedule();};
+logout=function(){if(!cloudMode){baseLogout();return}if(working){toast('Синк дууссаны дараа гарна уу.');return;}if(pending()&&!confirm('Илгээгдээгүй мэдээлэл энэ төхөөрөмжид үлдэнэ. Гарах уу?'))return;audit('Системээс гарсан','Med Pass');saveWorkspace();clearTimeout(timer);session=null;workspace=null;cloudMode=false;user=null;state=demoState;accounts=demoAccounts;syncError='';if($('modal').open)$('modal').close();loginView();setMode();};$('logoutBtn').onclick=logout;
+document.addEventListener('click',async e=>{let a=e.target.closest('[data-cloud]');if(!a||!cloudMode||!user)return;switch(a.dataset.cloud){case 'sync':syncCloud();break;case 'backup':download('MedPass-pending-'+today()+'.json',JSON.stringify({format:'MedPass',...state,baseRevision:workspace.revision},null,2),'application/json');break;case 'pull':if(working||offline())return;if(!confirm('Илгээгдээгүй өөрчлөлтөө нөөцөлсөн үү? Серверийн мэдээллээр солих уу?'))return;working=true;try{let r=checkRemote(await rpc('mp_read'));setRemote(r);syncError='';render()}catch(e){syncError=e.message;updateSyncUI()}finally{working=false;updateSyncUI()}break;}});
+window.addEventListener('online',()=>{if(cloudMode){if(!session)syncError='Сүлжээ сэргэлээ. Серверийн эрхээр дахин нэвтэрнэ үү.';schedule();render()}});window.addEventListener('offline',()=>{if(cloudMode)render()});setInterval(()=>{if(cloudMode&&session&&!offline())syncCloud()},15000);
+
+// Med Pass workspace enhancements. Existing data model and RPC contract remain compatible.
+const mpIcons={home:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',devices:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/>',logs:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',schedule:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-12 5h6"/>',reports:'<path d="M3 3v18h18M8 16v-5m5 5V7m5 9V4"/>',audit:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',offline:'<path d="M20 7h-9a5 5 0 0 0-5 5m14-5-3-3m3 3-3 3M4 17h9a5 5 0 0 0 5-5m-14 5 3-3m-3 3 3 3"/>',staff:'<circle cx="9" cy="8" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/><circle cx="12" cy="12" r="7"/>',tickets:'<path d="M14 6a4 4 0 0 0-5 5L3 17l4 4 6-6a4 4 0 0 0 5-5l-3 3-3-3z"/>',checks:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8 12l2 2 5-5m-7 8h8"/>',stock:'<path d="m3 7 9-4 9 4v10l-9 4-9-4zm0 0 9 4 9-4m-9 4v10"/>',handoffs:'<path d="M3 7h18m-4-4 4 4-4 4M21 17H3m4-4-4 4 4 4"/>',files:'<path d="M6 3h8l4 4v14H6zm8 0v5h4M9 13h6m-6 4h6"/>',qr:'<path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h3v3h-3zm4 4h3v3h-3zm-4 3h1"/>',notifications:'<path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/>',shifts:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2M3 3l3 3m15-3-3 3"/>',moon:'<path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>',lock:'<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>'};
+const mpIcon=k=>`<svg class="iconMP" viewBox="0 0 24 24" aria-hidden="true">${mpIcons[k]||mpIcons.logs}</svg>`;
+const mpRead=(k,f)=>{try{return JSON.parse(localStorage.getItem(k)||'null')??f}catch{return f}};const mpWrite=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+let mpTheme=mpRead('mp.theme','light');const mpSetTheme=()=>{document.documentElement.dataset.theme=mpTheme;$('mpTheme').innerHTML=mpIcon(mpTheme==='dark'?'sun':'moon');$('mpTheme').title=mpTheme==='dark'?'Цайвар горим':'Бараан горим'};
+$('demoToggle').insertAdjacentHTML('afterend','<button id="mpTheme" class="small" aria-label="Дэлгэцийн горим"></button><button id="mpBell" class="small" data-act="go:notifications" aria-label="Мэдэгдэл"></button><button id="mpLock" class="small" aria-label="Түгжих" title="Түгжих">'+mpIcon('lock')+'</button>');
+$('mpTheme').onclick=()=>{mpTheme=mpTheme==='dark'?'light':'dark';mpWrite('mp.theme',mpTheme);mpSetTheme()};mpSetTheme();
+// Durable local snapshots and daily rolling backup. Legacy localStorage is retained for migration / cloud cache compatibility.
+let mpDB=null,mpDBStatus='Нээгдэж байна',mpQueue=Promise.resolve(),mpLastBackup='',mpLastInteraction=Date.now();
+function mpOpenDB(){return new Promise((res,rej)=>{const r=indexedDB.open('MedPassWorkspace',1);r.onupgradeneeded=()=>{for(const k of ['snapshots','backups'])if(!r.result.objectStoreNames.contains(k))r.result.createObjectStore(k,{keyPath:'key'})};r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);r.onblocked=()=>rej(Error('IndexedDB blocked'))})}
+function mpIDB(mode,store,fn){return new Promise((res,rej)=>{const tx=mpDB.transaction(store,mode),r=fn(tx.objectStore(store));tx.oncomplete=()=>res(r?.result);tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error||Error('Transaction aborted'))})}
+const mpScope=()=>cloudMode&&workspace?'cloud:'+cfg.url+'|'+workspace.email:'demo';
+function mpSnapshot(){return {key:mpScope(),saved:stamp(),data:clone(state),...(cloudMode&&workspace?{base:clone(workspace.base),revision:workspace.revision,workspace:clone(workspace)}: {})}}
+function mpStore(){if(!mpDB)return;const s=mpSnapshot();mpQueue=mpQueue.catch(()=>{}).then(async()=>{await mpIDB('readwrite','snapshots',o=>o.put(s));mpDBStatus='IndexedDB · хадгалсан';const bk=s.key+'|'+date(s.saved),old=await mpIDB('readonly','backups',o=>o.get(bk));if(!old){await mpIDB('readwrite','backups',o=>o.put({...s,key:bk}));const all=await mpIDB('readonly','backups',o=>o.getAllKeys());for(const k of all.filter(k=>k.startsWith(s.key+'|')).sort().reverse().slice(7))await mpIDB('readwrite','backups',o=>o.delete(k));}mpLastBackup=date(s.saved)}).catch(()=>{mpDBStatus='IndexedDB алдаа · JSON нөөц татна уу';if(user)toast(mpDBStatus)})}
+const mpPersistOld=persist;persist=function(){const ok=mpPersistOld();if(!cloudMode)mpStore();return ok};
+const mpSaveWorkOld=saveWorkspace;saveWorkspace=function(){const ok=mpSaveWorkOld();mpStore();return ok};
+const mpStartOld=start;start=async function(){try{mpDB=await mpOpenDB();mpDBStatus='IndexedDB · бэлэн';const saved=await mpIDB('readonly','snapshots',o=>o.get('demo'));if(saved?.data&&valid({...saved.data,format:'MedPass'})&&valid3(saved.data)){state=saved.data;normalize3()}if(navigator.storage?.persisted)navigator.storage.persisted().then(p=>{if(!p)mpDBStatus+=' (хадгалалтын зөвшөөрөл хүсэж болно)'}).catch(()=>{});}catch{mpDBStatus='IndexedDB боломжгүй · LocalStorage ашиглана'}if(state.demo)for(const [i,d] of state.devices.entries()){if(d.note==='Жишээ өгөгдөл'&&d.mpDaily===undefined){Object.assign(d,{mpDaily:true,mpStart:shift(-1),mpTime:i===0?'00:01':'17:00',mpLead:60,mpCal:shift(i===0?3:20),mpServiceLead:7,mpCalLead:7});}}await mpStartOld()};
+// Password-encrypted export (AES-GCM, PBKDF2). Does not claim to encrypt the browser cache.
+function mpB64(a){let s='';for(let i=0;i<a.length;i+=16384)s+=String.fromCharCode(...a.slice(i,i+16384));return btoa(s)}const mpUnB64=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0));
+async function mpKey(pass,salt){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:250000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+function mpEncrypted(){if(!admin())return;modal('Шифрлэсэн нөөц',`<p>Нөөц файлыг AES-GCM ашиглан хамгаална. Нууц үгээ мартвал сэргээх боломжгүй.</p><label>Нөөцийн нууц үг (12+ тэмдэгт)<input name="pass" type="password" minlength="12" required autocomplete="new-password"></label>`,async v=>{try{if(v.pass.length<12)return;const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),key=await mpKey(v.pass,salt),cipher=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(JSON.stringify({format:'MedPass',...state,exported:stamp()}))));download('MedPass-'+today()+'.mpbackup',JSON.stringify({format:'MedPassEncrypted',salt:mpB64(salt),iv:mpB64(iv),cipher:mpB64(cipher)}),'application/json');$('modal').close();toast('Шифрлэсэн нөөц үүсгэлээ.')}catch{toast('Шифрлэх боломжгүй.')}})}
+function mpRestoreData(x){if(!admin()||cloudMode||!valid(x)||!valid3(x))throw Error('Нөөцийн бүтэц эсвэл эрх тохирохгүй');if(!confirm('Одоогийн өгөгдлийг солих уу? Эхлээд нөөцөлсөн эсэхээ шалгана уу.'))return;const previousAudit=state.audit;state={schema:1,demo:!!x.demo,...Object.fromEntries(cloudKeys.map(k=>[k,x[k]||[]]))};state.audit=[...new Map([...state.audit,...previousAudit].map(a=>[a.id,a])).values()];normalize3();audit('Нөөц сэргээсэн','Med Pass');commit('Нөөц сэргээгдлээ.');}
+const mpFile=document.createElement('input');mpFile.type='file';mpFile.accept='.mpbackup';mpFile.hidden=true;document.body.append(mpFile);mpFile.onchange=async()=>{let f=mpFile.files[0];mpFile.value='';if(!f||!admin()||cloudMode)return;try{if(f.size>30e6)throw Error();const x=JSON.parse(await f.text());if(x.format!=='MedPassEncrypted')throw Error();const pass=prompt('Нөөцийн нууц үг');if(pass===null)return;const key=await mpKey(pass,mpUnB64(x.salt)),plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:mpUnB64(x.iv)},key,mpUnB64(x.cipher));mpRestoreData(JSON.parse(new TextDecoder().decode(plain)))}catch{toast('Нууц үг буруу эсвэл нөөц файл гэмтсэн.')}};
+async function mpBackups(){if(!admin()||!mpDB)return;const all=(await mpIDB('readonly','backups',o=>o.getAll())).filter(x=>x.key.startsWith(mpScope()+'|')).sort((a,b)=>b.saved.localeCompare(a.saved));modal('Автомат нөөц · 7 хоног',all.length?all.map((x,i)=>`<div class="mpRow"><span>${esc(dt(x.saved))} · ${x.data.devices.length} төхөөрөмж</span><button type="button" data-mpbackup="${i}">JSON татах</button></div>`).join(''):'<p>Нөөц хараахан байхгүй.</p>',()=> $('modal').close());$('modal').querySelectorAll('[data-mpbackup]').forEach(b=>b.onclick=()=>{const x=all[+b.dataset.mpbackup];download('MedPass-auto-'+date(x.saved)+'.json',JSON.stringify({format:'MedPass',...x.data}),'application/json')})}
+// Deadline engine. Each device opts into daily tracking and has its own time, calibration and lead periods.
+const mpCfg=d=>({daily:!!d.mpDaily,start:d.mpStart||today(),time:d.mpTime||'17:00',lead:Math.max(1,Math.min(1440,Number(d.mpLead)||60)),serviceLead:Math.max(1,Math.min(90,Number(d.mpServiceLead)||7)),calLead:Math.max(1,Math.min(90,Number(d.mpCalLead)||7)),esc1:Math.max(1,Number(d.mpEsc1)||2),esc2:Math.max(2,Number(d.mpEsc2)||24),cal:d.mpCal||''});
+function mpLocalDue(day,time){return new Date(day+'T'+time+':00').getTime()}
+function mpDailyLogs(d,day){return state.logs.filter(l=>l.device===d.id&&l.type===types[0]&&l.mpKind!=='shift'&&l.date===day&&l.result!=='Дутуу'&&Number.isFinite(Date.parse(l.created))&&date(l.created)>=day).sort((a,b)=>a.created.localeCompare(b.created))}
+function mpDueItem(d,kind,day,at,lead,now){let diff=at-now;if(!Number.isFinite(at)||diff>lead*60000)return null;const c=mpCfg(d),late=diff<=0,hrs=-diff/3600000,stage=late?(hrs>=c.esc2?3:hrs>=c.esc1?2:1):0;return {id:`${d.id}|${kind}|${day}`,key:`${d.id}|${kind}|${day}|${stage}`,device:d.id,kind,day,at,late,stage,lead,label:kind==='passport'?'Паспорт хөтлөлт':kind==='service'?'Техник үйлчилгээ':'Шалгалт / тохируулга',d}}
+function mpTasks(now=Date.now(),ds=state.devices){let out=[];for(const d of ds){if(d.status===statuses[4])continue;const c=mpCfg(d);if(c.daily){for(let n=0;n<30;n++){const day=shift(-n);if(day<c.start||mpDailyLogs(d,day).length)continue;const item=mpDueItem(d,'passport',day,mpLocalDue(day,c.time),c.lead,now);if(item)out.push(item)}}for(const [kind,day,lead] of [['service',d.next,c.serviceLead],['calibration',c.cal,c.calLead]])if(day){const item=mpDueItem(d,kind,day,mpLocalDue(day,'17:00'),lead*1440,now);if(item)out.push(item)}}return out.sort((a,b)=>a.at-b.at)}
+function mpScopeDevices(){return ['Сувилагч','Эмч'].includes(user?.role)?state.devices.filter(d=>d.department===user.department):state.devices}
+function mpVisibleTasks(){return mpTasks(Date.now(),mpScopeDevices()).filter(t=>!['Сувилагч','Эмч'].includes(user.role)||t.kind==='passport').filter(t=>!manager()||t.stage>=3)}
+function mpRemaining(t){let m=Math.ceil(Math.abs(t.at-Date.now())/60000);let s=m>=1440?Math.floor(m/1440)+' хоног':m>=60?Math.floor(m/60)+' цаг':m+' мин';return s+(t.late?' хоцорсон':' үлдсэн')}
+function mpStage(t){return t.stage===3?'Удирдлагын хяналт':t.stage===2?'Инженерийн хяналт':t.stage===1?'Хугацаа хэтэрсэн':'Хугацаа ойртсон'}
+function mpDeadlineForm(id){if(!admin())return;const d=deviceBy(id);if(!d)return;const c=mpCfg(d);modal('Хугацааны тохиргоо · '+esc(d.code),`<div class="notice">Хугацааг байгууллагын баталсан журам, үйлдвэрлэгчийн заавраар тогтооно. Паспортын хоцрогдол нь ашиглах зөвшөөрлийг автоматаар өөрчлөхгүй.</div><div class="formgrid"><label class="full"><input type="checkbox" style="width:auto" name="daily" ${c.daily?'checked':''}> Өдөр бүр паспорт хөтлөх</label>${inp('Хяналт эхлэх өдөр','start',c.start,true,'date')}${inp('Өдөр тутмын дуусах цаг','time',c.time,true,'time')}${inp('Паспортын сануулга (минут)','lead',c.lead,true,'number')}${inp('Дараагийн техник үйлчилгээ','next',d.next,false,'date')}${inp('Үйлчилгээний сануулга (хоног)','serviceLead',c.serviceLead,true,'number')}${inp('Дараагийн шалгалт тохируулга','cal',c.cal,false,'date')}${inp('Шалгалтын сануулга (хоног)','calLead',c.calLead,true,'number')}${inp('Инженерт шилжүүлэх (цаг)','esc1',c.esc1,true,'number')}${inp('Удирдлагад шилжүүлэх (цаг)','esc2',c.esc2,true,'number')}</div>`,v=>{if(!admin())return;let a=+v.esc1,b=+v.esc2;if(!Number.isInteger(+v.lead)||+v.lead<1||+v.lead>1440||[v.serviceLead,v.calLead].some(x=>!Number.isInteger(+x)||+x<1||+x>90)||!Number.isFinite(a)||a<1||b<a||b>720||v.start>today()){toast('Хугацааны утгуудыг шалгана уу.');return}Object.assign(d,{mpDaily:!!v.daily,mpStart:v.start,mpTime:v.time,mpLead:+v.lead,mpServiceLead:+v.serviceLead,mpCalLead:+v.calLead,mpCal:v.cal,mpEsc1:a,mpEsc2:b,next:v.next,updated:stamp()});audit('Хугацааны тохиргоо',d.code);finish3('Хугацааны тохиргоо хадгалагдлаа.');})}
+// Read state is per user / per stage. Reading does not change completion.
+const mpUserKey=()=>`mp.notify.${mpScope()}.${user?.id}`;let mpNotFilter='all',mpReadIds=[];function mpReadState(){return mpRead(mpUserKey(),[])}
+function mpMark(key){const a=mpReadState();if(!a.includes(key))mpWrite(mpUserKey(),[...a,key].slice(-3000));render()}
+function mpNoticeRows(tasks,limit=100){const read=mpReadState();return tasks.slice(0,limit).map(t=>`<div class="mpRow ${read.includes(t.key)?'':'unread'}"><div><span class="badge ${t.late?'bad':'warn'}">${mpStage(t)}</span><h3>${esc(t.label)} · ${esc(t.d.name)}</h3><div class="tiny muted">${esc(t.d.code)} · ${esc(t.d.department)} · ${esc(dt(t.at))}</div><div class="mpDue">${mpRemaining(t)}</div></div><div class="actions">${btn('Паспорт','open:'+t.device,'small')}${btn('Уншсан','mpread:'+esc(t.key),'small')}</div></div>`).join('')||'<div class="empty">Анхаарах хугацаатай ажил байхгүй.</div>'}
+function mpNoticePage(){let all=mpVisibleTasks(),read=mpReadState(),ts=all.filter(t=>mpNotFilter==='all'||mpNotFilter==='late'&&t.late||mpNotFilter==='soon'&&!t.late||mpNotFilter==='unread'&&!read.includes(t.key));return head('Мэдэгдлийн төв','Хугацаа ойртсон, хоцорсон ажлын бодит бүртгэл',btn('Windows / браузер мэдэгдэл','mppermission','small'))+`<div class="stats">${mpStat('Нийт',all.length,'notifications')}${mpStat('Хоцорсон',all.filter(t=>t.late).length,'audit')}${mpStat('Ойртсон',all.filter(t=>!t.late).length,'schedule')}${mpStat('Уншаагүй',all.filter(t=>!read.includes(t.key)).length,'logs')}</div><div class="panel"><div class="panelhead"><div class="actions">${[['all','Бүгд'],['late','Хоцорсон'],['soon','Ойртсон'],['unread','Уншаагүй']].map(([k,v])=>btn(v,'mpfilter:'+k,mpNotFilter===k?'primary':'small')).join('')}</div>${btn('Бүгдийг унших','mpreadall','small')}</div>${mpNoticeRows(ts)}</div><div class="panel"><h2>Бусад ажлын анхааруулга</h2>${state.tickets.filter(t=>t.status!==ticketSteps[5]&&mpScopeDevices().some(d=>d.id===t.device)).map(t=>`<div class="mpRow"><div>${esc(deviceBy(t.device)?.name)} · ${esc(t.priority)}<div class="tiny muted">${esc(t.status)}</div></div>${btn('Дуудлага','ticketview:'+t.id,'small')}</div>`).join('')||'<p class="muted">Нээлттэй дуудлагагүй.</p>'}${technical()||manager()?state.stock.filter(s=>Number(s.qty)<=Number(s.min??2)).map(s=>`<p>Сэлбэгийн үлдэгдэл: ${esc(s.name)} · ${esc(s.qty)}</p>`).join(''):''}<p class="tiny muted">Өдөр тутмын паспортын сүүлийн 30 хоногийн хоцрогдлыг харуулна. ${cloudMode?countPending()+' синк хүлээгдэж буй өөрчлөлт.':'Дотоод туршилтын горим.'} Мэдэгдэл унших нь ажлыг хаахгүй.</p></div>`}
+function mpStat(t,n,i){return `<div class="stat"><span class="symbol">${mpIcon(i)}</span><div class="muted tiny">${esc(t)}</div><div class="number">${esc(n)}</div></div>`}
+function mpCompliance(ds,now=Date.now()){const rows=[];for(const d of ds){const c=mpCfg(d);if(!c.daily||d.status===statuses[4])continue;for(let i=0;i<7;i++){let day=shift(-i),due=mpLocalDue(day,c.time);if(day<c.start||due>now)continue;const logs=mpDailyLogs(d,day);rows.push({d,day,due,complete:logs.length>0,onTime:logs.some(l=>Date.parse(l.created)<=due)})}}return rows}
+function mpCompliancePanel(ds){const rows=mpCompliance(ds),deps=[...new Set(ds.map(d=>d.department))],ontime=rows.filter(r=>r.onTime).length,pc=rows.length?Math.round(ontime/rows.length*100):null;return `<div class="panel"><h2>Паспорт хөтлөлтийн биелэлт · сүүлийн 7 хоног</h2><div class="mpRow"><div class="mpDonut" style="background:conic-gradient(#059669 ${pc||0}%,var(--line) 0)"><div><strong>${pc===null?'—':pc+'%'}</strong><span class="tiny muted">Хугацаандаа</span></div></div><div><b>${ontime} / ${rows.length} хугацаа болсон ажил</b><p class="tiny muted">Хоцорч нөхсөн: ${rows.filter(r=>r.complete&&!r.onTime).length} · Хийгээгүй: ${rows.filter(r=>!r.complete).length}</p></div></div>${deps.map(dept=>{let rr=rows.filter(r=>r.d.department===dept),n=rr.filter(r=>r.onTime).length,p=rr.length?Math.round(n/rr.length*100):0;return `<div style="margin:12px 0"><div class="panelhead"><span>${esc(dept)}</span><b>${rr.length?p+'%':'—'} · ${n}/${rr.length}</b></div><div class="bartrack"><div class="barfill" style="width:${p}%"></div></div></div>`}).join('')}<p class="mpHint">Зөвхөн өдөр тутмын хяналт идэвхжүүлсэн төхөөрөмж. Үйлдэл хийсэн өдөр ба бодитоор бүртгэсэн цагийг ялгана.</p></div>`}
+function mpKpiPanel(ds){let ids=new Set(ds.map(d=>d.id)),ts=state.tickets.filter(t=>ids.has(t.device)),closed=ts.filter(t=>Number.isFinite(Date.parse(t.closed))&&Date.parse(t.closed)>=Date.parse(t.created)),mean=(arr)=>arr.length?(arr.reduce((s,x)=>s+x,0)/arr.length).toFixed(1)+' цаг':'—',response=ts.map(t=>{let h=t.history?.find(h=>h.step===ticketSteps[1]);return h?(Date.parse(h.created)-Date.parse(t.created))/36e5:NaN}).filter(x=>Number.isFinite(x)&&x>=0),available=ds.filter(d=>d.status!=='Ашиглалтаас гарсан'),pct=available.length?(available.filter(d=>d.status==='Хэвийн').length/available.length*100).toFixed(1)+'%':'—',cost=state.movements.filter(m=>m.kind==='Зарлага').reduce((s,m)=>s+(Number(m.cost)||0),0);return `<div class="panel"><h2>Инженерийн KPI</h2><div class="mpKpi">${mpStat('Хаасан дуудлага',closed.length,'tickets')}${mpStat('Дундаж шийдвэрлэх хугацаа',mean(closed.map(t=>(Date.parse(t.closed)-Date.parse(t.created))/36e5)),'audit')}${mpStat('Хариу өгөх хугацаа',mean(response),'schedule')}${mpStat('Одоогийн хэвийн төхөөрөмж',pct,'devices')}${mpStat('Сэлбэгийн зарлага',cost.toLocaleString()+' ₮','stock')}${mpStat('MTBF / хугацааны Availability','—','reports')}</div><p class="mpHint">Дуудлага нээгдсэнээс хаасан хүртэлх хугацаа нь MTTR-ийн орлуулах үзүүлэлт; жинхэнэ MTBF, ажиллагааны цаг, хугацааны availability-д runtime/downtime хэмжилт шаардлагатай. Зохиомол KPI харуулахгүй.</p></div>`}
+function mpHome(){let ds=mpScopeDevices(),ts=mpVisibleTasks(),open=state.tickets.filter(t=>t.status!==ticketSteps[5]&&ds.some(d=>d.id===t.device)),role=user.role,clinical=['Сувилагч','Эмч'].includes(role),actions=clinical?btn('QR паспорт','go:qr')+btn('Өдөр тутмын үзлэг','go:checks')+btn('Эвдрэл мэдээлэх','ticketnew','primary'):manager()?btn('Тайлан','go:reports','primary'):btn('Засварын самбар','go:tickets')+btn('Төхөөрөмж нэмэх','add','primary');return `<div class="mpHero"><div><div class="mpTag" style="color:#bed8fa">${esc(role)} · ${esc(user.department)}</div><h1>Сайн байна уу, ${esc(user.name)}!</h1><div class="muted">${esc(today())} · ${clinical?'Таны тасгийн төхөөрөмж, үзлэг ба паспорт':manager()?'Нэгдсэн хяналт ба гүйцэтгэл':'Тоног төхөөрөмжийн нэгдсэн ажлын орчин'}</div></div><div class="actions">${actions}</div></div>${state.demo?'<div class="notice">Жишээ өгөгдөл · зөвхөн туршилт.</div>':''}<div class="stats">${mpStat('Төхөөрөмж',ds.length,'devices')}${mpStat('Хэвийн',ds.filter(d=>d.status==='Хэвийн').length,'checks')}${mpStat('Нээлттэй дуудлага',open.length,'tickets')}${mpStat('Хугацаа хоцорсон',ts.filter(t=>t.late).length,'notifications')}</div><div class="mpGrid"><div class="panel"><div class="panelhead"><h2>Анхаарах ажил</h2>${btn('Бүгд','go:notifications','small')}</div>${mpNoticeRows(ts,4)}</div>${mpCompliancePanel(ds)}</div>${!clinical?mpKpiPanel(ds):''}<div class="panelhead"><h2>${clinical?'Миний тасгийн паспорт':'Тоног төхөөрөмжийн паспорт'}</h2>${btn('Бүгдийг үзэх','go:devices','small')}</div><div class="devicegrid">${ds.slice(0,4).map(deviceCard).join('')||'<div class="empty">Төхөөрөмж байхгүй.</div>'}</div>`}
+function mpKanban(){return head('Засварын ажлын самбар','Үе шат бүрийн эрх, баталгаажуулалт хэвээр үйлчилнэ',btn('+ Дуудлага','ticketnew','primary'))+`<div class="mpBoard">${ticketSteps.map((step,i)=>{let ts=state.tickets.filter(t=>t.status===step);return `<section class="mpLane"><div class="panelhead"><h3>${esc(step)}</h3><span class="badge">${ts.length}</span></div>${ts.map(t=>`<article class="mpTicket"><div class="tiny muted">${esc(deviceBy(t.device)?.code)} · ${esc(t.priority)}</div><h3>${esc(deviceBy(t.device)?.name)}</h3><p>${esc(t.description)}</p><div class="tiny muted">${esc(t.assignee||t.actor)} · ${esc(dt(t.created))}</div><div class="actions">${btn('Түүх','ticketview:'+t.id,'small')}${i<5&&(i<4||admin())?btn('Дараагийн шат','ticketnext:'+t.id,'small'):''}</div></article>`).join('')||'<div class="empty">Ажил байхгүй</div>'}</section>`}).join('')}</div>`}
+function mpTimeline(d){let ev=[...(d.commissioned?[{time:d.commissioned,title:'Ашиглалтад орсон',desc:d.name}]:[]),...state.logs.filter(l=>l.device===d.id).map(l=>({time:l.created||l.date,title:l.mpKind==='shift'?'Ээлжийн тэмдэглэл':l.type,desc:l.description,actor:l.actor})),...state.tickets.filter(t=>t.device===d.id).flatMap(t=>(t.history||[]).map(h=>({time:h.created,title:'Дуудлага · '+h.step,desc:h.note,actor:h.actor}))),...state.handoffs.filter(h=>h.device===d.id).map(h=>({time:h.created,title:'Хүлээлцэх акт',desc:h.from+' → '+h.to,actor:h.actor}))].sort((a,b)=>Date.parse(b.time)-Date.parse(a.time));return `<div class="panel"><div class="panelhead"><h2>Digital Passport Timeline</h2><span class="badge">${ev.length} үйл явдал</span></div><div class="mpTimeline">${ev.map(e=>`<div class="mpEvent"><div class="tiny muted">${esc(dt(e.time))} · ${esc(e.actor||'')}</div><b>${esc(e.title)}</b><div class="preline">${esc(e.desc)}</div></div>`).join('')||'<p class="muted">Түүх байхгүй.</p>'}</div></div>`}
+// Shift handover: append-only log entries, two independent users, no change of device ownership.
+function mpShifts(){let rows=state.logs.filter(l=>l.mpKind==='shift'&&l.mpShiftAction==='send');return head('Ээлж хүлээлцэх','Ээлжийн ажлын тэмдэглэл, хүлээн авсан хүний баталгаажуулалт',btn('+ Ээлж хүлээлцэх','mpshift','primary'))+table3(['Төхөөрөмж / огноо','Хүлээлгэн өгсөн','Хүлээн авагч','Тэмдэглэл','Төлөв'],rows.map(l=>{let a=state.logs.find(x=>x.mpShiftRef===l.id&&x.mpShiftAction==='accept');return [esc(deviceBy(l.device)?.name)+'<br>'+esc(dt(l.created)),person(l),esc(l.mpReceiverName),esc(l.description),a?'Баталгаажсан · '+esc(a.actor):user.id===l.mpReceiver?btn('Хүлээн авах','mpshiftaccept:'+l.id,'small'):'Хүлээгдэж буй']}))}
+function mpShiftForm(){if(!writeUser())return;modal('Ээлж хүлээлцэх',`<div class="formgrid">${dselect()}<label>Хүлээн авагч<select required name="receiver">${accounts.filter(a=>a.active&&a.id!==user.id&&a.role!=='Удирдлага').map(a=>`<option value="${esc(a.id)}">${esc(a.name)} · ${esc(a.role)}</option>`).join('')}</select></label>${area('Хүлээлцэх тэмдэглэл, анхаарах ажил','note')}</div>`,v=>{let d=deviceBy(v.device),a=accounts.find(a=>a.id===v.receiver&&a.active&&a.id!==user.id&&a.role!=='Удирдлага');if(!writeUser()||!d||!a||!v.note.trim())return;record3(d,types[0],v.note.trim(),'Ээлж хүлээлцэх');Object.assign(state.logs.at(-1),{mpKind:'shift',mpShiftAction:'send',mpReceiver:a.id,mpReceiverName:a.name});audit('Ээлж хүлээлцсэн',d.code);finish3('Хүлээн авагчийн баталгаажуулалт хүлээгдэнэ.');})}
+function mpShiftAccept(id){let l=state.logs.find(l=>l.id===id&&l.mpKind==='shift'&&l.mpShiftAction==='send'&&l.mpReceiver===user.id),d=deviceBy(l?.device);if(!writeUser()||!l||!d||state.logs.some(x=>x.mpShiftRef===id))return;modal('Ээлж хүлээн авах',`<p>${esc(l.description)}</p>${area('Хүлээн авсан тэмдэглэл','note')}`,v=>{if(!v.note.trim()||user.id!==l.mpReceiver||state.logs.some(x=>x.mpShiftRef===id))return;record3(d,types[0],v.note.trim(),'Ээлж хүлээн авсан');Object.assign(state.logs.at(-1),{mpKind:'shift',mpShiftAction:'accept',mpShiftRef:id});audit('Ээлж хүлээн авсан',d.code);finish3('Ээлж баталгаажлаа.');})}
+
+// Self-contained .xlsx writer (stored ZIP) and reader (stored/deflate ZIP), no CDN.
+const mpEnc=new TextEncoder(),mpDec=new TextDecoder();const mpCRCtable=Uint32Array.from({length:256},(_,i)=>{for(let k=0;k<8;k++)i=i&1?0xedb88320^(i>>>1):i>>>1;return i>>>0});function mpCRC(b){let n=0xffffffff;for(const v of b)n=mpCRCtable[(n^v)&255]^(n>>>8);return (n^0xffffffff)>>>0}
+function mpZip(files){let chunks=[],central=[],off=0;for(const [name,content] of Object.entries(files)){let n=mpEnc.encode(name),b=typeof content==='string'?mpEnc.encode(content):content,crc=mpCRC(b),h=new Uint8Array(30+n.length),v=new DataView(h.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint32(14,crc,true);v.setUint32(18,b.length,true);v.setUint32(22,b.length,true);v.setUint16(26,n.length,true);h.set(n,30);let c=new Uint8Array(46+n.length),w=new DataView(c.buffer);w.setUint32(0,0x02014b50,true);w.setUint16(4,20,true);w.setUint16(6,20,true);w.setUint32(16,crc,true);w.setUint32(20,b.length,true);w.setUint32(24,b.length,true);w.setUint16(28,n.length,true);w.setUint32(42,off,true);c.set(n,46);chunks.push(h,b);central.push(c);off+=h.length+b.length}let size=central.reduce((s,c)=>s+c.length,0),e=new Uint8Array(22),v=new DataView(e.buffer);v.setUint32(0,0x06054b50,true);v.setUint16(8,central.length,true);v.setUint16(10,central.length,true);v.setUint32(12,size,true);v.setUint32(16,off,true);return new Blob([...chunks,...central,e],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})}
+async function mpUnzip(buf){let v=new DataView(buf),b=new Uint8Array(buf),end=-1;for(let i=b.length-22;i>=Math.max(0,b.length-65557);i--)if(v.getUint32(i,true)===0x06054b50){end=i;break}if(end<0)throw Error('ZIP бүтэц буруу');let count=v.getUint16(end+10,true),pos=v.getUint32(end+16,true),out={},total=0;if(count>300)throw Error('Файл хэт том');for(let i=0;i<count;i++){if(pos+46>b.length||v.getUint32(pos,true)!==0x02014b50)throw Error('ZIP алдаа');let flags=v.getUint16(pos+8,true),method=v.getUint16(pos+10,true),crc=v.getUint32(pos+16,true),size=v.getUint32(pos+20,true),raw=v.getUint32(pos+24,true),nl=v.getUint16(pos+28,true),el=v.getUint16(pos+30,true),cl=v.getUint16(pos+32,true),local=v.getUint32(pos+42,true),name=mpDec.decode(b.slice(pos+46,pos+46+nl));pos+=46+nl+el+cl;if(!/^xl\/(?:worksheets\/sheet\d+\.xml|sharedStrings\.xml|workbook\.xml|_rels\/workbook\.xml\.rels)$/.test(name))continue;if(flags&1||raw>10e6||(total+=raw)>20e6||local+30>b.length||v.getUint32(local,true)!==0x04034b50)throw Error('ZIP дэмжихгүй');let start=local+30+v.getUint16(local+26,true)+v.getUint16(local+28,true);if(start+size>b.length)throw Error('ZIP алдаа');let bytes=b.slice(start,start+size);if(method===8){const reader=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();let parts=[],n=0;while(true){let r=await reader.read();if(r.done)break;n+=r.value.length;if(n>raw||n>10e6){await reader.cancel();throw Error('Хэт том ZIP')}parts.push(r.value)}bytes=new Uint8Array(n);let o=0;for(const p of parts){bytes.set(p,o);o+=p.length}}else if(method!==0)throw Error('ZIP шахалт дэмжихгүй');if(bytes.length!==raw||mpCRC(bytes)!==crc)throw Error('ZIP CRC алдаа');out[name]=mpDec.decode(bytes)}return out}
+const mpXml=s=>String(s??'').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));const mpCol=i=>{let s='';for(i++;i;i=Math.floor((i-1)/26))s=String.fromCharCode(65+(i-1)%26)+s;return s};
+const mpXMLHead='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',mpXNS='http://schemas.openxmlformats.org/spreadsheetml/2006/main',mpRNS='http://schemas.openxmlformats.org/officeDocument/2006/relationships',mpPNS='http://schemas.openxmlformats.org/package/2006/relationships';
+function mpXlsx(sheets){let files={'[Content_Types].xml':mpXMLHead+`<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>${sheets.map((_,i)=>`<Override PartName="/xl/worksheets/sheet${i+1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`,'_rels/.rels':mpXMLHead+`<Relationships xmlns="${mpPNS}"><Relationship Id="rId1" Type="${mpRNS}/officeDocument" Target="xl/workbook.xml"/></Relationships>`,'xl/workbook.xml':mpXMLHead+`<workbook xmlns="${mpXNS}" xmlns:r="${mpRNS}"><sheets>${sheets.map(([name],i)=>`<sheet name="${mpXml(name)}" sheetId="${i+1}" r:id="rId${i+1}"/>`).join('')}</sheets></workbook>`,'xl/_rels/workbook.xml.rels':mpXMLHead+`<Relationships xmlns="${mpPNS}">${sheets.map((_,i)=>`<Relationship Id="rId${i+1}" Type="${mpRNS}/worksheet" Target="worksheets/sheet${i+1}.xml"/>`).join('')}</Relationships>`};sheets.forEach(([_,rows],i)=>files[`xl/worksheets/sheet${i+1}.xml`]=mpXMLHead+`<worksheet xmlns="${mpXNS}"><sheetData>${rows.map((r,j)=>`<row r="${j+1}">${r.map((s,k)=>typeof s==='number'&&Number.isFinite(s)?`<c r="${mpCol(k)}${j+1}"><v>${s}</v></c>`:`<c r="${mpCol(k)}${j+1}" t="inlineStr"><is><t xml:space="preserve">${mpXml(s)}</t></is></c>`).join('')}</row>`).join('')}</sheetData></worksheet>`);return mpZip(files)}
+function mpBlobDownload(name,blob){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)}
+const mpHeaders=['Код','Нэр','Үйлдвэрлэгч','Загвар','Серийн дугаар','Тасаг','Хариуцагч','Ашиглалтад орсон','Дараагийн үйлчилгээ','Шалгалт тохируулга','Төлөв','Тайлбар'];const mpDeviceFields=['code','name','maker','model','serial','department','owner','commissioned','next','mpCal','status','note'];
+function mpExcel(template=false){if(!admin()&&!manager())return;let rows=[mpHeaders,...(template?[]:state.devices.map(d=>mpDeviceFields.map(k=>d[k]||'')))],sheets=[['Төхөөрөмж',rows]];if(!template){sheets.push(['Бүртгэл',[['Код','Огноо','Төрөл','Тайлбар','Үр дүн','Ажилтан','Бүртгэсэн цаг','Offline'],...sortedLogs().map(l=>[deviceBy(l.device)?.code,l.date,l.type,l.description,l.result,l.actor,l.created,l.offline?'Тийм':'Үгүй'])]],['Тасгийн KPI',[['Тасаг','Хугацаа болсон','Хугацаандаа','Хоцорсон эсвэл хийгээгүй'],...[...new Set(state.devices.map(d=>d.department))].map(dept=>{let r=mpCompliance(state.devices.filter(d=>d.department===dept)),n=r.filter(x=>x.onTime).length;return [dept,r.length,n,r.length-n]})]])}mpBlobDownload(template?'MedPass-template.xlsx':'MedPass-'+today()+'.xlsx',mpXlsx(sheets));toast('Excel файл үүсгэлээ.');}
+function mpParseXML(s){if(!s||/<!DOCTYPE|<!ENTITY/i.test(s))throw Error('XML бүтэц буруу');const x=new DOMParser().parseFromString(s,'application/xml');if(x.querySelector('parsererror'))throw Error('XML алдаа');return x}function mpEls(x,n){return [...x.getElementsByTagNameNS('*',n)]}function mpXRows(files){let sheet=files['xl/worksheets/sheet1.xml'];if(!sheet)throw Error('Эхний ажлын хуудас олдсонгүй');const shared=files['xl/sharedStrings.xml']?mpEls(mpParseXML(files['xl/sharedStrings.xml']),'si').map(si=>mpEls(si,'t').map(t=>t.textContent).join('')):[];return mpEls(mpParseXML(sheet),'row').map(r=>{let a=[];for(const c of mpEls(r,'c')){let ref=c.getAttribute('r')||'',m=/^([A-Z]+)\d+$/.exec(ref);if(!m)continue;let col=[...m[1]].reduce((n,x)=>n*26+x.charCodeAt(0)-64,0)-1;if(col>100)continue;if(mpEls(c,'f').length)throw Error('Томьёотой нүдийг утга болгож хадгална уу');let t=c.getAttribute('t'),v=mpEls(c,'v')[0]?.textContent||'';a[col]=t==='inlineStr'?mpEls(c,'t').map(x=>x.textContent).join(''):t==='s'?shared[+v]??'':v;}return a})}
+const mpXFile=document.createElement('input');mpXFile.type='file';mpXFile.accept='.xlsx';mpXFile.hidden=true;document.body.append(mpXFile);mpXFile.onchange=async()=>{let f=mpXFile.files[0];mpXFile.value='';if(!f||!admin())return;try{if(f.size>10e6)throw Error('10 MB-аас их файл дэмжихгүй');const rows=mpXRows(await mpUnzip(await f.arrayBuffer()));if(!rows.length||mpHeaders.some((h,i)=>rows[0][i]?.trim()!==h))throw Error('Med Pass-ийн Excel загвар ашиглана уу');const data=rows.slice(1).filter(r=>r.some(x=>String(x??'').trim()));if(!data.length||data.length>500)throw Error('1–500 мөр оруулна уу');const existing=new Set(state.devices.map(d=>d.code.toLowerCase())),newItems=[];for(let i=0;i<data.length;i++){let d=Object.fromEntries(mpDeviceFields.map((k,j)=>[k,String(data[i][j]??'').trim()]));if(!d.code||!d.name||!d.department||existing.has(d.code.toLowerCase()))throw Error(`${i+2} мөр: код давхцсан эсвэл заавал бөглөх утга дутуу`);for(let k of ['commissioned','next','mpCal']){if(/^\d+(\.\d+)?$/.test(d[k]))d[k]=new Date(Date.UTC(1899,11,30)+Math.round(+d[k])*86400000).toISOString().slice(0,10);if(d[k]&&!/^\d{4}-\d{2}-\d{2}$/.test(d[k]))throw Error(`${i+2} мөр: огноо YYYY-MM-DD байх ёстой`)}if(!statuses.includes(d.status||'Хэвийн'))throw Error(`${i+2} мөр: төлөв буруу`);d.status=d.status||'Хэвийн';existing.add(d.code.toLowerCase());newItems.push({...d,id:uid(),updated:stamp()})}if(!confirm(`${newItems.length} шинэ төхөөрөмж нэмэх үү? Өмнөх төхөөрөмжийг солихгүй.`))return;state.devices.push(...newItems);audit('Excel импорт',newItems.length+' төхөөрөмж');commit('Excel импорт амжилттай.');}catch(e){toast(e.message||'Excel импорт алдаа')}};
+
+// Safe three-way merge: independently changed rows can merge; shared device / inventory workflows are held for review.
+let mpConflict=null;function mpChanges(base,other){let rows=[];for(const k of cloudKeys){const b=new Map(base[k].map(x=>[x.id,x])),o=new Map(other[k].map(x=>[x.id,x]));for(const [id,x] of o)if(!eq(x,b.get(id)))rows.push({k,id,old:b.get(id),value:x});for(const [id,x] of b)if(!o.has(id))rows.push({k,id,old:x,value:null})}return rows}
+function mpResources(c){if(c.k==='audit')return [];let x=c.value||c.old||{},a=[c.k+':'+c.id];if(c.k==='devices')a.push('device:'+c.id);if(x.device)a.push('device:'+x.device);if(c.k==='stock')a.push('stock:'+c.id);if(x.stock)a.push('stock:'+x.stock);if(c.k==='devices'&&x.code)a.push('code:'+x.code.toLowerCase());return a}
+mergeRemote=function(base,local,remote){let l=mpChanges(base,local),r=mpChanges(base,remote),out=clone(remote),over=[];for(const c of l){if(c.k==='audit')continue;let rs=mpResources(c);for(const b of r){if(b.k==='audit')continue;if(c.k===b.k&&c.id===b.id&&eq(c.value,b.value))continue;if(mpResources(b).some(x=>rs.includes(x)))over.push({local:c,remote:b})}}if(l.some(c=>!c.value)||over.length){mpConflict={over,local:l,remote:r};return null}for(const c of l){if(c.k==='audit'){if(!out.audit.some(a=>a.id===c.id)&&c.value)out.audit.unshift(c.value);continue}let i=out[c.k].findIndex(x=>x.id===c.id);if(i<0)out[c.k].push(clone(c.value));else out[c.k][i]=clone(c.value)}mpConflict=null;return out};
+function mpConflictPanel(){if(!cloudMode)return '';return `<div class="panel"><h2>Smart Sync · Өөрчлөлтийн хяналт</h2><p>${countPending()} өөрчлөлт серверт илгээгдээгүй. Өөр төхөөрөмжийн тусдаа өөрчлөлтийг нэгтгэнэ. Нэг төхөөрөмж, сэлбэг дээр давхцсан үйлдлийг автоматаар дарж бичихгүй.</p>${mpConflict?`<div class="notice warn"><b>Зөрчил илэрсэн</b><p>Дотоод ба серверийн өөрчлөлт давхцсан: ${mpConflict.over.length}. Нөөцөө татаж, эрх бүхий инженерээр шалгуулна. Серверийн хуулбар авахад дотоод өөрчлөлт алдагдах тул баталгаажуулалт шаардлагатай.</p>${mpConflict.over.slice(0,20).map(c=>`<div>${esc(c.local.k)} · ${esc(c.local.value?.code||c.local.id)} ↔ ${esc(c.remote.k)} · ${esc(c.remote.value?.code||c.remote.id)}</div>`).join('')}<button data-mp="conflict">Зөрчлийн JSON татах</button></div>`:'<p class="muted">Одоогоор илэрсэн зөрчил байхгүй.</p>'}</div>`}
+// Native Windows tray bridge only on the localhost desktop origin. Generic deadlines only, no names or credentials.
+const mpNative=location.origin==='http://127.0.0.1:47841';let mpNativeToken='',mpNativeLast='',mpSent=new Set(),mpLastNotify=0;
+async function mpTray(tasks,clear=false){if(!mpNative)return false;try{if(!mpNativeToken){let r=await fetch('/desktop-token',{cache:'no-store'});if(!r.ok)return false;mpNativeToken=await r.text()}let deadlines=clear?[]:tasks.map(t=>({key:t.id||t.key,at:t.at,lead:t.lead,esc1:mpCfg(t.d).esc1,esc2:mpCfg(t.d).esc2,minStage:manager()?3:0}));let body=JSON.stringify({deadlines,expires:clear?0:Date.now()+24*3600000});if(body===mpNativeLast)return true;let r=await fetch('/desktop-deadlines',{method:'POST',headers:{'Content-Type':'application/json','X-MedPass-Token':mpNativeToken},body});if(r.ok){mpNativeLast=body;return true}}catch{}return false}
+async function mpNotifyPermission(){if(mpNative){toast('Windows tray идэвхтэй бол хугацааны сануулга ирнэ. Windows мэдэгдлийн тохиргоог шалгана уу.');mpLastNotify=0;mpScheduleSignature='';mpTick();return}if(!('Notification'in window)){toast('Энэ хөтөч системийн мэдэгдэл дэмжихгүй.');return}try{let p=await Notification.requestPermission();toast(p==='granted'?'Мэдэгдэл зөвшөөрөгдлөө.':'Мэдэгдлийн зөвшөөрөл олгогдоогүй.');if(p==='granted')mpTick()}catch{toast('HTTPS эсвэл localhost ашиглана уу.')}}
+function mpTick(){if(!user)return;const tasks=mpVisibleTasks(),read=mpReadState(),n=tasks.filter(t=>!read.includes(t.key)).length;$('mpBell').innerHTML=mpIcon('notifications')+(n?`<span class="mpCount">${n}</span>`:'');$('mpBell').title=n+' уншаагүй мэдэгдэл';if(mpNative){
+ const now=Date.now(),clinical=['Сувилагч','Эмч'].includes(user.role),scheduled=mpTasks(now,mpScopeDevices()).filter(t=>!clinical||t.kind==='passport');const future=[];for(const d of mpScopeDevices()){if(d.status===statuses[4])continue;const c=mpCfg(d);if(c.daily){for(const day of [today(),shift(1)]){const at=mpLocalDue(day,c.time);if(day>=c.start&&!mpDailyLogs(d,day).length&&at>now+c.lead*60000&&at-c.lead*60000<now+24*3600000)future.push({key:d.id+'|passport|'+day,at,lead:c.lead,d})}}if(!clinical){for(const [k,day,lead] of [['service',d.next,c.serviceLead],['calibration',c.cal,c.calLead]])if(day&&mpLocalDue(day,'17:00')>now+lead*86400000&&mpLocalDue(day,'17:00')-lead*86400000<now+24*3600000)future.push({key:d.id+'|'+k+'|'+day,at:mpLocalDue(day,'17:00'),lead:lead*1440,d})}}let all=[...scheduled,...future],sig=all.map(t=>(t.id||t.key)+'|'+t.at+'|'+t.lead+'|'+mpCfg(t.d).esc1+'|'+mpCfg(t.d).esc2).join(';')+'|'+user.id;if(sig!==mpScheduleSignature||now-mpLastNotify>60000){mpScheduleSignature=sig;mpLastNotify=now;mpTray(all)}}else if('Notification'in window&&Notification.permission==='granted'){let fresh=tasks.filter(t=>!read.includes(t.key)&&!mpSent.has(t.key));if(fresh.length){fresh.forEach(t=>mpSent.add(t.key));const title='Med Pass · Хугацааны сануулга',opts={body:fresh.length+' шинэ хугацаатай ажил байна. Med Pass-ийг нээнэ үү.',tag:'medpass-deadline'};try{new Notification(title,opts)}catch{navigator.serviceWorker?.getRegistration().then(r=>r?.showNotification(title,opts)).catch(()=>{})}}}}
+let mpScheduleSignature='';
+// Extend access rules without weakening the existing ones.
+navs.splice(1,0,['notifications','!','Мэдэгдэл']);navs.splice(navs.findIndex(n=>n[0]==='handoffs')+1,0,['shifts','◷','Ээлж хүлээлцэх']);
+const mpOldRender=render;let mpPrevPage='';render=function(){mpOldRender();if(!user)return;const c=$('content');$('nav').querySelectorAll('[data-nav]').forEach(b=>{let i=b.querySelector('.ico');if(i)i.innerHTML=mpIcon(b.dataset.nav)});if(page==='home')c.innerHTML=mpHome();if(page==='tickets')c.innerHTML=mpKanban();if(page==='notifications')c.innerHTML=mpNoticePage();if(page==='shifts')c.innerHTML=mpShifts();if(page==='detail'){const d=deviceBy(selected);if(d){let cfg=mpCfg(d);c.insertAdjacentHTML('beforeend',`<div class="panel"><div class="panelhead"><h2>Хугацааны хяналт</h2>${btn('Тохируулах','mpdeadline:'+d.id,'small')}</div><div class="detailgrid"><div>Өдөр тутмын паспорт<b>${cfg.daily?esc(cfg.time)+' · идэвхтэй':'Тохируулаагүй'}</b></div><div>Техник үйлчилгээ<b>${esc(d.next||'—')}</b></div><div>Шалгалт тохируулга<b>${esc(cfg.cal||'—')}</b></div></div><div class="actions mpNoPrint">${btn('PDF / хэвлэх','print','primary')}${btn('Ээлж хүлээлцэх','go:shifts')}</div></div>`+mpTimeline(d))}}if(page==='reports')c.insertAdjacentHTML('afterbegin',`<div class="panel"><div class="panelhead"><h2>Excel өгөгдөл солилцох</h2><div class="actions">${btn('Excel экспорт','mpexcel','primary')}${btn('Загвар татах','mptemplate')}${btn('Excel импорт','mpimport')}</div></div><p class="tiny muted">.xlsx загварын эхний хуудсыг ашиглана. Шинэ төхөөрөмж нэмнэ; давхардлыг хүлээн авахгүй.</p></div>`+mpCompliancePanel(state.devices)+mpKpiPanel(state.devices));if(page==='offline'||page==='settings')c.insertAdjacentHTML('beforeend',`<div class="panel"><h2>Дотоод хадгалалт ба хамгаалалт</h2><p>${esc(mpDBStatus)} · Автомат нөөц: ${esc(mpLastBackup||'эхний хадгалалтаар үүснэ')}</p><p class="tiny muted">IndexedDB болон хуучин LocalStorage нийцтэй. Нөөц болон кэш нь тухайн browser profile-д хадгалагдана. AES-GCM нь зөвхөн шифрлэсэн экспортод үйлчилнэ. Бодит өгөгдөлд OS шифрлэлт, серверийн хамгаалалт шаардлагатай.</p><div class="actions">${btn('Автомат нөөцүүд','mpbackups')}${btn('Шифрлэсэн нөөц','mpencrypt')}${btn('Шифрлэсэн нөөц сэргээх','mpdecrypt')}${btn('Хадгалалтын зөвшөөрөл','mppersist')}${btn('Мэдэгдэл зөвшөөрөх','mppermission')}</div></div>`+mpConflictPanel());if(page==='schedule')c.insertAdjacentHTML('beforeend',`<div class="panel"><h2>Паспорт, үйлчилгээ, шалгалтын хугацаа</h2>${mpNoticeRows(mpVisibleTasks())}</div>`);if(page==='devices'&&admin())c.insertAdjacentHTML('afterbegin',`<div class="actions mpNoPrint" style="margin-bottom:12px">${btn('Excel импорт','mpimport')}${btn('Excel загвар','mptemplate')}${btn('Excel экспорт','mpexcel')}</div>`);if(mpPrevPage!==page){c.classList.remove('mpFlash');void c.offsetWidth;c.classList.add('mpFlash');mpPrevPage=page}mpTick()};
+const mpOldAction=action;action=function(a){if(!user)return;const [op,...rest]=a.split(':'),id=rest.join(':');if(op.startsWith('mp')){if(!allowedAction(op))return;switch(op){case 'mpread':mpMark(id);break;case 'mpreadall':mpWrite(mpUserKey(),[...new Set([...mpReadState(),...mpVisibleTasks().map(t=>t.key)])].slice(-3000));render();break;case 'mpfilter':mpNotFilter=id;render();break;case 'mpdeadline':mpDeadlineForm(id);break;case 'mpshift':mpShiftForm();break;case 'mpshiftaccept':mpShiftAccept(id);break;case 'mpexcel':mpExcel();break;case 'mptemplate':mpExcel(true);break;case 'mpimport':if(admin())mpXFile.click();break;case 'mpencrypt':mpEncrypted();break;case 'mpdecrypt':if(admin()&&!cloudMode)mpFile.click();break;case 'mpbackups':mpBackups();break;case 'mppersist':navigator.storage?.persist?.().then(ok=>toast(ok?'Хадгалалтын зөвшөөрөл олгогдлоо.':'Хөтөч зөвшөөрөл олгосонгүй.')).catch(()=>toast('Дэмжихгүй.'));break;case 'mppermission':mpNotifyPermission();break}return}mpOldAction(a)};
+document.addEventListener('click',e=>{if(e.target.closest('[data-mp="conflict"]')&&admin()&&mpConflict)download('MedPass-conflict-'+today()+'.json',JSON.stringify(mpConflict,null,2),'application/json')});
+const mpOldLogin=$('loginForm').onsubmit;$('loginForm').onsubmit=async e=>{e.preventDefault();mpLastInteraction=Date.now();if(mpDB&&$('modeChoice').value==='cloud'){try{const c=cloudConfig(),email=e.target.username.value.trim().toLowerCase(),key='cloud:'+c.url+'|'+email;const snap=await mpIDB('readonly','snapshots',o=>o.get(key));const lskey='medpass.cloud.cache.'+encodeURIComponent(c.url)+'|'+encodeURIComponent(email);if(snap?.workspace&&!localStorage.getItem(lskey))localStorage.setItem(lskey,JSON.stringify(snap.workspace))}catch{}}await mpOldLogin(e);if(user){mpSent=new Set();mpLastNotify=0;mpTick();mpStore()}};
+const mpOldLogout=logout;logout=function(){mpOldLogout();if(!user){mpTray([],true);mpSent.clear();mpConflict=null;mpLastNotify=0;mpScheduleSignature=''}};$('logoutBtn').onclick=logout;$('mpLock').onclick=logout;
+for(const event of ['pointerdown','keydown','touchstart'])document.addEventListener(event,()=>{mpLastInteraction=Date.now()},{passive:true});setInterval(()=>{if(!user)return;if(Date.now()-mpLastInteraction>=15*60000){if(!working){ // auto lock preserves pending workspace and avoids a blocking confirmation on unattended machine
+ if(cloudMode){audit('Автомат түгжээ','Med Pass');saveWorkspace();clearTimeout(timer);session=null;workspace=null;cloudMode=false;user=null;state=demoState;accounts=demoAccounts;if($('modal').open)$('modal').close();loginView();mpTray([],true);mpScheduleSignature='';mpLastNotify=0}else logout();}return}mpTick();if((page==='home'||page==='notifications'||page==='schedule')&&!$('modal').open&&!working&&document.visibilityState==='visible')render()},60000);
+
+start();
+</script></body></html>
